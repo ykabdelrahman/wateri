@@ -65,8 +65,9 @@ Bug reports, translations, accessibility fixes and code contributions are welcom
 
 ## License
 
-Wateri is released under the [MIT License](LICENSE). Original character art, icons, animations
-and reminder tones are covered by the same license. Figtree and IBM Plex Sans Arabic are
-distributed under the SIL Open Font License with their own notices.
+Wateri’s source code is released under the [MIT License](LICENSE). The original character art,
+icons, animations and reminder sounds are dedicated to the public domain under
+[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Figtree and IBM Plex Sans Arabic
+are distributed under the SIL Open Font License with their own notices.
 [Figtree notice](core/designsystem/FONT_LICENSE_OFL.txt) ·
 [IBM Plex Sans Arabic notice](core/designsystem/OFL-IBMPlexSansArabic.txt)
