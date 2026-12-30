@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_diagnostics">التشخيص</string>
+    <string name="settings_diagnostics_log">سجل التشخيص</string>
+    <string name="settings_diagnostics_last_crash">آخر تعطّل: %1$s</string>
+    <string name="settings_diagnostics_no_crash">لم يُسجَّل أي تعطّل</string>
+    <string name="settings_diagnostics_share">مشاركة التشخيص</string>
+    <string name="settings_diagnostics_clear">مسح</string>
+    <string name="settings_diagnostics_note">سجل صغير لتوقيت التذكيرات والأعطال، محفوظ على هذا الهاتف فقط. لا يحتوي أبداً على مشروباتك أو هدفك أو ملفك الشخصي، ولا يُرسَل إلا عندما تشاركه بنفسك.</string>
+</resources>

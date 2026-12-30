@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Common -->
+    <string name="settings_back">Back</string>
+    <string name="settings_cancel">Cancel</string>
+    <string name="settings_continue">Continue</string>
+    <string name="settings_save">Save</string>
+    <string name="settings_add">Add</string>
+    <string name="settings_delete">Delete</string>
+    <string name="settings_on">On</string>
+    <string name="settings_off">Off</string>
+    <string name="settings_allowed">Allowed</string>
+    <string name="settings_move_up">Move up</string>
+    <string name="settings_move_down">Move down</string>
+
+    <!-- Home -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_search">Search settings</string>
+    <string name="settings_search_empty_title">Nothing found</string>
+    <string name="settings_search_empty_body">No setting matches “%1$s”. Try a shorter word.</string>
+    <string name="settings_section_profile">Profile</string>
+    <string name="settings_section_profile_sub">Adjust your daily goal and more</string>
+    <string name="settings_section_notifications">Notifications</string>
+    <string name="settings_section_notifications_sub">Configure how you get reminded</string>
+    <string name="settings_section_cups">Cups and drinks</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_section_general">General</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_section_data_sub">Everything stays on this phone</string>
+    <string name="settings_section_about">About</string>
+    <string name="settings_profile_unnamed">Your profile</string>
+    <string name="settings_profile_goal">%1$s daily goal</string>
+
+    <string name="settings_reminders">Reminders</string>
+    <string name="settings_notification_sounds">Notification sounds</string>
+    <string name="settings_achievements">Badge alerts</string>
+    <string name="settings_stickers">Stickers in notifications</string>
+    <string name="settings_permission">Notification permission</string>
+    <string name="settings_my_cups">My cups</string>
+    <string name="settings_other_drinks">Other drinks</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_home_screen">Home screen</string>
+    <string name="settings_units">Units</string>
+    <string name="settings_week_start">Week start</string>
+    <string name="settings_day_reset">Day reset time</string>
+    <string name="settings_reset_data">Reset data</string>
+    <string name="settings_sounds">App sounds</string>
+    <string name="settings_haptics">Haptics</string>
+    <string name="settings_advanced">Advanced</string>
+    <string name="settings_export_csv">Export CSV</string>
+    <string name="settings_share_csv">Share history as CSV</string>
+    <string name="settings_import_csv">Import CSV</string>
+    <string name="settings_backup">Back up</string>
+    <string name="settings_restore">Restore backup</string>
+    <string name="settings_about">About Wateri</string>
+
+    <!-- Reset / restore -->
+    <string name="settings_reset_title">Reset data?</string>
+    <string name="settings_reset_body">This deletes every logged drink and all achievement progress. Your profile, cups and settings stay.</string>
+    <string name="settings_reset_title_2">Are you sure?</string>
+    <string name="settings_reset_body_2">This can’t be undone. Back up first if you might want your history later.</string>
+    <string name="settings_reset_confirm">Delete history</string>
+    <string name="settings_restore_title">Restore this backup?</string>
+    <string name="settings_restore_body">Your current history, cups, reminders and settings are replaced by the backup.</string>
+    <string name="settings_restore_confirm">Restore</string>
+
+    <!-- Data outcomes -->
+    <string name="settings_msg_exported">History exported</string>
+    <plurals name="settings_msg_imported">
+        <item quantity="one">Imported %1$d drink</item>
+        <item quantity="other">Imported %1$d drinks</item>
+    </plurals>
+    <plurals name="settings_msg_imported_skipped">
+        <item quantity="one">Imported %1$d drink, skipped %2$d unreadable lines</item>
+        <item quantity="other">Imported %1$d drinks, skipped %2$d unreadable lines</item>
+    </plurals>
+    <plurals name="settings_msg_imported_duplicates">
+        <item quantity="one">Imported %1$d drink, skipped %2$d already in your history</item>
+        <item quantity="other">Imported %1$d drinks, skipped %2$d already in your history</item>
+    </plurals>
+    <plurals name="settings_msg_imported_duplicates_skipped">
+        <item quantity="one">Imported %1$d drink, skipped %2$d already in your history and %3$d unreadable lines</item>
+        <item quantity="other">Imported %1$d drinks, skipped %2$d already in your history and %3$d unreadable lines</item>
+    </plurals>
+    <string name="settings_msg_backed_up">Backup saved</string>
+    <string name="settings_msg_restored">Backup restored</string>
+    <string name="settings_msg_restore_invalid">That file isn’t a Wateri backup. Nothing was changed.</string>
+    <string name="settings_msg_reset">History deleted</string>
+    <string name="settings_msg_file_failed">Couldn’t read or write that file. Try another location.</string>
+    <string name="settings_msg_restore_failed">Couldn’t restore this backup. Please try again.</string>
+    <string name="settings_msg_failed">Something went wrong. Please try again.</string>
+
+    <!-- Appearance labels -->
+    <string name="settings_layout_character">Companion</string>
+    <string name="settings_layout_ring">Ring</string>
+    <string name="settings_layout_grid">Grid</string>
+    <string name="settings_dark_system">System</string>
+    <string name="settings_dark_light">Light</string>
+    <string name="settings_dark_dark">Dark</string>
+    <string name="settings_sound_default">Phone default</string>
+</resources>

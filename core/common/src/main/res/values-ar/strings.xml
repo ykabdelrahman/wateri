@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_unit_ml">مل</string>
+    <string name="common_unit_l">لتر</string>
+    <string name="common_unit_us_oz">أونصة</string>
+    <string name="common_unit_uk_oz">أونصة سائلة</string>
+    <string name="common_unit_kg">كغ</string>
+    <string name="common_unit_lb">رطل</string>
+</resources>

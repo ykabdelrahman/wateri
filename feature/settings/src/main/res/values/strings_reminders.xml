@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_reminder_type">Reminder type</string>
+    <string name="settings_reminder_type_choose">Choose reminder type</string>
+    <string name="settings_type_static">Fixed times</string>
+    <string name="settings_type_interval">Regular intervals</string>
+    <string name="settings_type_water_level">Water level</string>
+    <string name="settings_type_static_desc">Choose individual reminder times.</string>
+    <string name="settings_type_interval_desc">Repeat between a start and end time.</string>
+    <string name="settings_type_water_level_desc">Only remind me when I fall behind my goal.</string>
+    <string name="settings_days_every">Every day</string>
+    <string name="settings_days_weekdays">Weekdays</string>
+    <string name="settings_days_weekends">Weekends</string>
+    <string name="settings_days_never">Never</string>
+    <string name="settings_notification_message">Messages</string>
+    <string name="settings_week_days">Reminder days</string>
+    <string name="settings_custom_reminders">Custom reminders</string>
+    <string name="settings_default_reminders">Default reminders</string>
+    <string name="settings_delete_reminder">Delete the %1$s reminder</string>
+    <string name="settings_schedule">Schedule</string>
+    <string name="settings_start_time">Start time</string>
+    <string name="settings_end_time">End time</string>
+    <string name="settings_interval">Interval</string>
+    <plurals name="settings_every_minutes">
+        <item quantity="one">Every %1$d min</item>
+        <item quantity="other">Every %1$d min</item>
+    </plurals>
+    <plurals name="settings_interval_count">
+        <item quantity="one">%1$d reminder a day</item>
+        <item quantity="other">%1$d reminders a day</item>
+    </plurals>
+    <string name="settings_goal_by_time">Daily goal by time</string>
+    <string name="settings_goal_by_time_sub">A reminder comes only if you’re below the mark</string>
+
+    <string name="settings_active_messages">Choose messages</string>
+    <string name="settings_messages_footer">Each reminder uses one selected message at random. The preview uses your name and goal.</string>
+    <string name="settings_add_message">Add custom message</string>
+    <string name="settings_delete_message">Delete message</string>
+    <string name="settings_message_placeholder">e.g. #name, a glass now keeps you on track</string>
+    <string name="settings_placeholders_hint">Tap to insert a value that fills in when the reminder arrives</string>
+
+    <string name="settings_week_days_footer">Turn reminders off on days you don’t need them, for example at the weekend.</string>
+    <string name="settings_reminder_options">Reminder options</string>
+    <string name="settings_stop_at_goal">Stop at my goal</string>
+    <string name="settings_stop_at_goal_footer">Once you reach your daily goal, the rest of today’s reminders stay quiet.</string>
+    <string name="settings_skip_reminders">Skip reminders</string>
+    <string name="settings_skip_after_log">Skip after a drink</string>
+    <string name="settings_snooze_for">Skip for</string>
+    <plurals name="settings_minutes">
+        <item quantity="one">%1$d minute</item>
+        <item quantity="other">%1$d minutes</item>
+    </plurals>
+    <plurals name="settings_skip_footer">
+        <item quantity="one">A reminder is skipped if you logged a drink in the last %1$d minute.</item>
+        <item quantity="other">A reminder is skipped if you logged a drink in the last %1$d minutes.</item>
+    </plurals>
+    <string name="settings_summary">Summary notification</string>
+    <string name="settings_skip_footer_off">When this is on, a reminder that comes soon after you log a drink is skipped.</string>
+    <string name="settings_summary_footer">An end-of-day report of how much you drank, sent once a day at the summary time.</string>
+    <string name="settings_summary_time">Summary time</string>
+    <string name="settings_alarm_clock">Treat reminders as alarms</string>
+    <string name="settings_alarm_clock_footer">Alarms get through battery savers that hold reminders back, but show an alarm icon in the status bar and can appear as your phone’s next alarm.</string>
+    <string name="settings_alarm_clock_auto">Automatic</string>
+    <string name="settings_alarm_clock_auto_desc">Only on phones known to hold reminders back (Xiaomi, Huawei, Honor, OPPO, realme, OnePlus, vivo).</string>
+    <string name="settings_alarm_clock_always">Always</string>
+    <string name="settings_alarm_clock_always_desc">Shows an alarm icon in the status bar, and reminders can appear as your phone’s next alarm.</string>
+    <string name="settings_alarm_clock_never">Never</string>
+    <string name="settings_alarm_clock_never_desc">Plain reminders on every phone.</string>
+
+    <string name="settings_sounds_footer">Tap a sound to hear it. Reminders use your phone’s notification volume and make no sound while the phone is on silent, vibrate or Do Not Disturb.</string>
+    <string name="settings_sounds_group_wateri">Wateri sounds</string>
+    <string name="settings_sounds_group_other">Other</string>
+    <string name="settings_sound_droplet">Droplet</string>
+    <string name="settings_sound_two_drops">Two drops</string>
+    <string name="settings_sound_bubbles">Bubbles</string>
+    <string name="settings_sound_stream">Stream</string>
+    <string name="settings_sound_glass_bell">Glass bell</string>
+    <string name="settings_sound_chime">Chime</string>
+    <string name="settings_sound_marimba">Marimba</string>
+    <string name="settings_sound_ping">Ping</string>
+    <string name="settings_sound_silent">Silent</string>
+    <string name="settings_sound_vibrate">Vibrate</string>
+    <string name="settings_sound_vibrate_footer">Reminders vibrate while this is on. Pick Silent above to have them vibrate without a sound.</string>
+    <string name="settings_sounds_muted">Your phone is on silent, vibrate or Do Not Disturb, so reminders will not make a sound right now.</string>
+    <string name="settings_sounds_summary_note">The daily summary uses your phone’s default notification sound.</string>
+    <string name="settings_channel_settings">System notification settings</string>
+
+    <string name="settings_permission_title">Reminder permissions</string>
+    <string name="settings_permission_notifications">Notifications</string>
+    <string name="settings_permission_notifications_footer">Needed to show reminders and achievements.</string>
+    <string name="settings_permission_alarms">Alarms &amp; reminders</string>
+    <string name="settings_permission_alarms_footer">Allow precise timing to reduce delays. Wateri skips reminders that arrive over two hours late.</string>
+    <string name="settings_permission_battery">Battery optimisation</string>
+    <string name="settings_permission_battery_footer">Some phones delay reminders while the screen is off. Check battery restrictions if reminders arrive late.</string>
+    <string name="settings_battery_unrestricted">Not restricted</string>
+    <string name="settings_battery_restricted">Restricted</string>
+    <string name="settings_permission_status">Status</string>
+    <string name="settings_granted">Granted</string>
+    <string name="settings_not_granted">Not granted</string>
+    <string name="settings_manage">Manage</string>
+    <string name="settings_drink_reminders">Drink reminders</string>
+    <string name="settings_add_time">Add a time</string>
+    <string name="settings_preview_sound">Play preview</string>
+    <string name="settings_reminders_paused">Paused</string>
+    <string name="settings_reminders_allow">Allow notifications</string>
+    <string name="settings_reminders_paused_body">Your schedule is saved. Turn on notifications to receive reminders.</string>
+    <string name="settings_reminders_needs_permission">Needs notification permission</string>
+    <string name="settings_delete_message_title">Delete this message?</string>
+</resources>

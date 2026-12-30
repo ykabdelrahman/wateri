@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp" android:height="192dp"
+    android:viewportWidth="160" android:viewportHeight="192">
+  <!-- A static version of the companion's cove for launchers that inflate RemoteViews. -->
+  <path android:fillColor="#FFD9F4FF" android:pathData="M0 0H160V192H0Z" />
+  <path android:fillColor="#FFFFEABE" android:pathData="M114 32a16 16 0 1 0 32 0a16 16 0 1 0 -32 0" />
+  <path android:fillColor="#FFFFBE50" android:pathData="M119 32a11 11 0 1 0 22 0a11 11 0 1 0 -22 0" />
+  <path android:fillColor="#FFFFFFFF"
+      android:pathData="M0 44Q7 38 13 49Q29 45 31 61H0ZM160 61Q149 49 144 66Q130 64 126 79H160Z" />
+  <path android:strokeColor="#FF3B91BA" android:strokeLineCap="round"
+      android:strokeWidth="1.25" android:pathData="M26 23q4 -1 5 3q1 -4 5 -4M42 18q3 -1 4 2q1 -4 4 -3" />
+  <path android:fillColor="#FF62C5BD"
+      android:pathData="M0 83C17 74 31 111 53 113H114C137 105 147 80 160 86V167H0Z" />
+  <path android:fillColor="#FF42AEB7"
+      android:pathData="M0 104Q16 95 39 126H120Q149 94 160 99V145H0Z" />
+  <path android:fillColor="#FFFFE8B0" android:pathData="M0 118Q22 108 55 124H109Q144 111 160 118V139H0Z" />
+  <path android:fillColor="#FF5AD8E8" android:pathData="M0 121C41 116 85 141 160 121V192H0Z" />
+  <path android:fillColor="#FF22AED1" android:pathData="M0 145Q25 136 60 145T160 141V192H0Z" />
+  <path android:fillColor="#FF1986B4" android:pathData="M0 165C38 181 86 148 160 167V192H0Z" />
+  <path android:strokeColor="#FFBAFAFF" android:strokeWidth="2" android:strokeLineCap="round"
+      android:pathData="M13 134h10M123 156h18M38 170h11M63 160h29M117 176h7" />
+  <path android:fillColor="#FF126288"
+      android:pathData="M0 147Q16 156 13 172Q29 158 19 179Q39 173 32 192H0ZM160 148Q147 158 148 173Q124 155 139 181Q108 175 117 192H160Z" />
+  <path android:strokeColor="#FFFF9277" android:strokeLineCap="round" android:strokeWidth="4"
+      android:pathData="M144 192Q139 171 145 164M142 178Q135 174 135 170M143 185Q150 183 151 176M12 192Q16 178 10 170M13 183Q20 179 19 175" />
+</vector>

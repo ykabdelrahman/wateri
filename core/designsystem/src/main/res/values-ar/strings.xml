@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ds_close">إغلاق</string>
+    <string name="ds_done">تم</string>
+    <string name="ds_loading">جارٍ التحميل</string>
+    <string name="ds_change_date">تغيير التاريخ</string>
+    <string name="ds_change_time">تغيير الوقت</string>
+    <string name="ds_key_double_zero">صفران</string>
+    <string name="ds_key_delete">حذف آخر رقم</string>
+    <string name="ds_page_of">الصفحة %1$d من %2$d</string>
+    <string name="ds_step_of">الخطوة %1$d من %2$d</string>
+    <string name="ds_colour_n">اللون %1$d</string>
+    <string name="ds_hydration_a11y">الترطيب %1$s من الهدف اليومي</string>
+    <string name="ds_list_separator">"، "</string>
+
+    <string name="ds_theme_ocean">محيط</string>
+    <string name="ds_theme_mint">نعناع</string>
+    <string name="ds_theme_coral">مرجان</string>
+    <string name="ds_theme_grape">عنب</string>
+
+    <string name="ds_sound_pour">سكب</string>
+    <string name="ds_sound_splash">رذاذ</string>
+    <string name="ds_sound_win">فوز</string>
+    <string name="ds_sound_click">نقرة</string>
+    <string name="ds_sound_undo">تراجع</string>
+    <string name="ds_clear_search">مسح البحث</string>
+    <string name="ds_clock">ساعة</string>
+    <string name="ds_keyboard">لوحة المفاتيح</string>
+</resources>

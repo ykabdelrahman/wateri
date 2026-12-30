@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_name">Name</string>
+    <string name="settings_name_empty">Add your name</string>
+    <string name="settings_name_title">Your name</string>
+    <string name="settings_name_placeholder">Used in reminders, e.g. “#name, time to drink”</string>
+    <string name="settings_gender">Gender</string>
+    <string name="settings_weight">Weight</string>
+    <string name="settings_activity">Activity level</string>
+    <string name="settings_climate">Climate</string>
+    <string name="settings_goal_title">Daily goal</string>
+    <string name="settings_goal_auto_sub">Suggested from your profile</string>
+    <string name="settings_goal_manual_sub">Your own goal</string>
+    <string name="settings_goal_how">How your goal is calculated</string>
+    <string name="settings_goal_set">Set my own goal</string>
+    <string name="settings_goal_use_suggested">Use suggested goal</string>
+    <string name="settings_goal_sheet_note">Between %1$s and %2$s. Your goal stays fixed until you switch back to the suggested one.</string>
+    <string name="settings_goal_note">The suggested goal is an estimate based on your weight, gender (including pregnancy or breastfeeding), activity and climate. Ask a health professional for medical advice on how much you should drink.</string>
+    <string name="settings_character">Companion</string>
+    <string name="settings_character_sub">Choose a companion</string>
+    <string name="settings_characters">Companions</string>
+    <string name="settings_characters_standard">Open water</string>
+    <string name="settings_characters_beach">By the shore</string>
+    <string name="settings_characters_relaxed">Riverbank</string>
+    <string name="settings_characters_business">The deep</string>
+    <string name="settings_characters_animals">Swim club</string>
+    <string name="settings_characters_other">Visitors</string>
+
+    <string name="settings_gender_male">Male</string>
+    <string name="settings_gender_female">Female</string>
+    <string name="settings_gender_pregnant">Pregnant</string>
+    <string name="settings_gender_breastfeeding">Breastfeeding</string>
+    <string name="settings_gender_other">Other</string>
+    <string name="settings_activity_sedentary">Sedentary</string>
+    <string name="settings_activity_sedentary_desc">Less than 30 minutes of exercise a day</string>
+    <string name="settings_activity_light">Light activity</string>
+    <string name="settings_activity_light_desc">At least 30 minutes of exercise every day</string>
+    <string name="settings_activity_moderate">Moderately active</string>
+    <string name="settings_activity_moderate_desc">Like walking for 1 hour 45 minutes every day</string>
+    <string name="settings_activity_very">Very active</string>
+    <string name="settings_activity_very_desc">Like brisk walking for 4 hours every day</string>
+    <string name="settings_climate_hot">Hot</string>
+    <string name="settings_climate_hot_desc">You sweat more, so you need more water</string>
+    <string name="settings_climate_temperate">Temperate</string>
+    <string name="settings_climate_temperate_desc">Mild days, no adjustment</string>
+    <string name="settings_climate_cold">Cold</string>
+    <string name="settings_climate_cold_desc">Cold, dry air takes water to warm up</string>
+    <string name="settings_preview_empty">Empty</string>
+    <string name="settings_preview_half">Half full</string>
+    <string name="settings_preview_full">Full</string>
+    <string name="settings_preview">Preview water level</string>
+    <string name="settings_friend_name">%1$s · %2$s</string>
+    <string name="settings_personal">About you</string>
+</resources>

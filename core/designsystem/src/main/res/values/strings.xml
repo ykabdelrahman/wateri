@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Labels used by design-system components themselves (sheet buttons, pickers, screen-reader text). -->
+<resources>
+    <string name="ds_close">Close</string>
+    <string name="ds_done">Done</string>
+    <string name="ds_loading">Loading</string>
+    <string name="ds_change_date">Change date</string>
+    <string name="ds_change_time">Change time</string>
+    <string name="ds_key_double_zero">Double zero</string>
+    <string name="ds_key_delete">Delete last digit</string>
+    <string name="ds_page_of">Page %1$d of %2$d</string>
+    <string name="ds_step_of">Step %1$d of %2$d</string>
+    <string name="ds_colour_n">Colour %1$d</string>
+    <!-- "Hydration 45% of daily goal"; the argument is an already formatted percentage. -->
+    <string name="ds_hydration_a11y">Hydration %1$s of daily goal</string>
+    <!-- Joins short items in a list ("Mon, Wed, Fri"); quoted to keep the trailing space. -->
+    <string name="ds_list_separator">", "</string>
+
+    <string name="ds_theme_ocean">Ocean</string>
+    <string name="ds_theme_mint">Mint</string>
+    <string name="ds_theme_coral">Coral</string>
+    <string name="ds_theme_grape">Grape</string>
+
+    <string name="ds_sound_pour">Pour</string>
+    <string name="ds_sound_splash">Splash</string>
+    <string name="ds_sound_win">Win</string>
+    <string name="ds_sound_click">Click</string>
+    <string name="ds_sound_undo">Undo</string>
+    <string name="ds_clear_search">Clear search</string>
+    <string name="ds_clock">Clock</string>
+    <string name="ds_keyboard">Keyboard</string>
+</resources>

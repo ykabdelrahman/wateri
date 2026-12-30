@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!-- Debug only: adb hook to clear the reminder banner snooze (see ResetBannerReceiver). -->
+        <receiver
+            android:name=".app.debug.ResetBannerReceiver"
+            android:exported="true"
+            tools:ignore="ExportedReceiver"
+            xmlns:tools="http://schemas.android.com/tools">
+            <intent-filter>
+                <action android:name="com.wateri.debug.RESET_REMINDER_BANNER" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

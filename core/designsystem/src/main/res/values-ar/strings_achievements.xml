@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ds_achievement_first_drink">أول مشروب مسجّل</string>
+    <string name="ds_achievement_first_drink_desc">سجّل أول مشروب لك.</string>
+    <string name="ds_achievement_daily_goal">الهدف اليومي</string>
+    <string name="ds_achievement_daily_goal_desc">حقّق هدفك اليومي من الماء. يبدأ من جديد كل يوم.</string>
+    <string name="ds_achievement_perfect_week">أسبوع مثالي</string>
+    <string name="ds_achievement_perfect_week_desc">حقّق هدفك 7 أيام متتالية.</string>
+    <string name="ds_achievement_habit">صار الترطيب عادة</string>
+    <string name="ds_achievement_habit_desc">حقّق هدفك 21 يومًا متتاليًا. شرب الماء أصبح عادة لديك الآن.</string>
+    <string name="ds_achievement_shared">مشاركة التقدّم</string>
+    <string name="ds_achievement_shared_desc">شارك تقدّمك أو أحد أوسمتك مع شخص ما.</string>
+    <string name="ds_achievement_overachiever_1">متفوّق I</string>
+    <string name="ds_achievement_overachiever_1_desc" formatted="false">تجاوز هدفك بنسبة 15% لمدة 5 أيام متتالية.</string>
+    <string name="ds_achievement_overachiever_2">متفوّق II</string>
+    <string name="ds_achievement_overachiever_2_desc" formatted="false">تجاوز هدفك بنسبة 15% لمدة 28 يومًا متتاليًا.</string>
+    <plurals name="ds_achievement_barrels">
+        <item quantity="zero">%1$d برميل</item>
+        <item quantity="one">برميل واحد</item>
+        <item quantity="two">برميلان</item>
+        <item quantity="few">%1$d براميل</item>
+        <item quantity="many">%1$d برميلًا</item>
+        <item quantity="other">%1$d برميل</item>
+    </plurals>
+    <plurals name="ds_achievement_barrels_desc">
+        <item quantity="zero">اشرب %2$s إجمالًا: %1$d برميل.</item>
+        <item quantity="one">اشرب %2$s إجمالًا: برميل واحد.</item>
+        <item quantity="two">اشرب %2$s إجمالًا: برميلان.</item>
+        <item quantity="few">اشرب %2$s إجمالًا: %1$d براميل.</item>
+        <item quantity="many">اشرب %2$s إجمالًا: %1$d برميلًا.</item>
+        <item quantity="other">اشرب %2$s إجمالًا: %1$d برميل.</item>
+    </plurals>
+    <plurals name="ds_achievement_goal_days">
+        <item quantity="zero">%1$d يوم في الهدف</item>
+        <item quantity="one">يوم واحد في الهدف</item>
+        <item quantity="two">يومان في الهدف</item>
+        <item quantity="few">%1$d أيام في الهدف</item>
+        <item quantity="many">%1$d يومًا في الهدف</item>
+        <item quantity="other">%1$d يوم في الهدف</item>
+    </plurals>
+    <plurals name="ds_achievement_goal_days_desc">
+        <item quantity="zero">حقّق هدفك %1$d يوم متتالٍ.</item>
+        <item quantity="one">حقّق هدفك يومًا واحدًا.</item>
+        <item quantity="two">حقّق هدفك يومين متتاليين.</item>
+        <item quantity="few">حقّق هدفك %1$d أيام متتالية.</item>
+        <item quantity="many">حقّق هدفك %1$d يومًا متتاليًا.</item>
+        <item quantity="other">حقّق هدفك %1$d يوم متتالٍ.</item>
+    </plurals>
+    <plurals name="ds_achievement_anniversary">
+        <item quantity="zero">الذكرى السنوية %1$d</item>
+        <item quantity="one">الذكرى السنوية الأولى</item>
+        <item quantity="two">الذكرى السنوية الثانية</item>
+        <item quantity="few">الذكرى السنوية %1$d</item>
+        <item quantity="many">الذكرى السنوية %1$d</item>
+        <item quantity="other">الذكرى السنوية %1$d</item>
+    </plurals>
+    <plurals name="ds_achievement_anniversary_desc">
+        <item quantity="zero">حافظ على ترطيبك مع Wateri لمدة %1$d سنة.</item>
+        <item quantity="one">حافظ على ترطيبك مع Wateri لمدة سنة.</item>
+        <item quantity="two">حافظ على ترطيبك مع Wateri لمدة سنتين.</item>
+        <item quantity="few">حافظ على ترطيبك مع Wateri لمدة %1$d سنوات.</item>
+        <item quantity="many">حافظ على ترطيبك مع Wateri لمدة %1$d سنة.</item>
+        <item quantity="other">حافظ على ترطيبك مع Wateri لمدة %1$d سنة.</item>
+    </plurals>
+    <string name="ds_achievement_new_cup">كوب جديد</string>
+    <string name="ds_achievement_new_cup_desc">أنشئ كوبًا خاصًا بك.</string>
+    <string name="ds_achievement_other_drink">شيء مختلف</string>
+    <string name="ds_achievement_other_drink_desc">سجّل مشروبًا غير الماء.</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_diagnostics">Diagnostics</string>
+    <string name="settings_diagnostics_log">Diagnostics log</string>
+    <string name="settings_diagnostics_last_crash">Last crash: %1$s</string>
+    <string name="settings_diagnostics_no_crash">No crashes recorded</string>
+    <string name="settings_diagnostics_share">Share diagnostics</string>
+    <string name="settings_diagnostics_clear">Clear</string>
+    <string name="settings_diagnostics_note">A small log of reminder timing and crashes, kept only on this phone. It never contains your drinks, goal or profile, and it is only sent when you share it.</string>
+</resources>

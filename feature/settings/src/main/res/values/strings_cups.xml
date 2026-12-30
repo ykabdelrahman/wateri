@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_add_cup">Add cup</string>
+    <string name="settings_edit_cup">Edit cup</string>
+    <string name="settings_cups_footer">Press and hold the Wateri app icon to log a cup from your phone’s home screen.</string>
+    <string name="settings_required">Required</string>
+    <string name="settings_drink_type">Drink type</string>
+    <string name="settings_hydration_impact">Hydration impact</string>
+    <string name="settings_factor_fixed">Set by the drink type</string>
+    <string name="settings_factor_custom">Adjustable for custom drinks</string>
+    <string name="settings_factor_example">%1$s counts as %2$s toward your goal</string>
+    <string name="settings_factor_short">Hydration ×%1$.1f</string>
+    <string name="settings_drink_amount">Drink amount</string>
+    <string name="settings_icon">Icon</string>
+    <string name="settings_color">Colour</string>
+    <string name="settings_delete_cup">Delete cup</string>
+    <string name="settings_delete_cup_title">Delete “%1$s”?</string>
+    <string name="settings_delete_cup_body">Drinks you already logged with this cup stay in your history.</string>
+    <string name="settings_cup_error_name">Give the cup a name.</string>
+    <string name="settings_cup_error_amount">Enter how much the cup holds.</string>
+    <string name="settings_cup_error_large">A cup can hold at most 5 litres.</string>
+
+    <string name="settings_drinks_active">Selected drinks</string>
+    <string name="settings_drinks_active_sub">Tap or drag a handle to change the order in Log a drink.</string>
+    <string name="settings_drinks_why">Why drinks count differently</string>
+    <string name="settings_add_custom_drink">Add custom drink</string>
+    <string name="settings_edit_drink">Edit drink</string>
+    <string name="settings_edit_drink_named">Edit %1$s</string>
+    <string name="settings_delete_drink">Delete drink</string>
+    <string name="settings_delete_drink_title">Delete “%1$s”?</string>
+    <string name="settings_delete_drink_body">It leaves the log sheet and your drink lists. Drinks you already logged with it stay in your history.</string>
+    <string name="settings_drink_name_taken">You already have a drink with this name.</string>
+    <string name="settings_group_water">Water &amp; sports</string>
+    <string name="settings_group_coffee">Coffee</string>
+    <string name="settings_group_tea">Tea</string>
+    <string name="settings_group_milk">Milk &amp; dairy</string>
+    <string name="settings_group_juice">Juice &amp; smoothies</string>
+    <string name="settings_group_soft">Soft drinks</string>
+    <string name="settings_group_other">Other</string>
+    <string name="settings_group_custom">Your drinks</string>
+    <string name="settings_cups_shortcuts">Reminder buttons</string>
+    <string name="settings_cups_shortcuts_hint">The first three cups appear on drink reminders.</string>
+    <string name="settings_cups_order">Quick add</string>
+    <string name="settings_cups_reorder">Tap a cup to edit it. Tap or drag a handle to reorder.</string>
+    <string name="settings_drinks_search">Find a drink</string>
+    <string name="settings_drinks_empty">No drinks match “%1$s”.</string>
+    <string name="settings_custom_untitled">Your drink</string>
+    <string name="settings_drinks_all">All drinks</string>
+    <string name="settings_drinks_order">Reorder (%1$d)</string>
+    <string name="settings_move_item">Move %1$s</string>
+</resources>

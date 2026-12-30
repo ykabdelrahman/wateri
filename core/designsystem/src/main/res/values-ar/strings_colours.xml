@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ds_colour_lake_blue">أزرق البحيرة</string>
+    <string name="ds_colour_aqua">سماوي</string>
+    <string name="ds_colour_teal">أخضر مزرق</string>
+    <string name="ds_colour_navy_blue">أزرق داكن</string>
+    <string name="ds_colour_violet">بنفسجي</string>
+    <string name="ds_colour_mint_green">أخضر نعناعي</string>
+    <string name="ds_colour_lime_green">أخضر ليموني</string>
+    <string name="ds_colour_emerald">أخضر زمردي</string>
+    <string name="ds_colour_leaf_green">أخضر ورقي</string>
+    <string name="ds_colour_olive">زيتوني</string>
+    <string name="ds_colour_lemon">أصفر ليموني</string>
+    <string name="ds_colour_gold">ذهبي</string>
+    <string name="ds_colour_amber">كهرماني</string>
+    <string name="ds_colour_orange">برتقالي</string>
+    <string name="ds_colour_peach">خوخي</string>
+    <string name="ds_colour_coral">مرجاني</string>
+    <string name="ds_colour_cherry_red">أحمر كرزي</string>
+    <string name="ds_colour_pink">وردي</string>
+    <string name="ds_colour_purple">أرجواني</string>
+    <string name="ds_colour_lilac">بنفسجي فاتح</string>
+    <string name="ds_colour_sand">رملي</string>
+    <string name="ds_colour_mocha">بني موكا</string>
+    <string name="ds_colour_sienna">بني محمر</string>
+    <string name="ds_colour_cinnamon">بني قرفة</string>
+    <string name="ds_colour_cocoa">بني كاكاو</string>
+    <string name="ds_colour_silver">فضي</string>
+    <string name="ds_colour_blue_grey">رمادي مزرق</string>
+    <string name="ds_colour_slate_grey">رمادي داكن</string>
+    <string name="ds_colour_coffee_brown">بني القهوة</string>
+    <string name="ds_colour_espresso">بني داكن</string>
+    <string name="ds_colour_current">اللون الحالي</string>
+</resources>

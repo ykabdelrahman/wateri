@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+        The in-app updater (Settings › About › App updates) is the only part of Wateri that uses the internet.
+        INTERNET fetches the update feed and the APK; REQUEST_INSTALL_PACKAGES
+        lets the system show its own "install this update?" confirmation. The hydration app stays fully offline.
+        See docs/UPDATES.md.
+    -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+
+    <application>
+        <!-- Shares CSV exports and backups from cache/settings_exports with the system share sheet. -->
+        <provider
+            android:name="com.wateri.feature.settings.data.SettingsFileProvider"
+            android:authorities="${applicationId}.settings.files"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/settings_file_paths" />
+        </provider>
+    </application>
+</manifest>

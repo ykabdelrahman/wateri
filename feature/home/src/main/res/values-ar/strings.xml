@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_remaining">متبقٍّ %1$s</string>
+    <string name="home_goal_reached">تحقّق الهدف</string>
+    <string name="home_progress_a11y">%1$s من %2$s، %3$s</string>
+    <string name="home_add_drink">سجّل مشروبًا</string>
+    <string name="home_close_picker">إغلاق قائمة الأكواب</string>
+    <string name="home_other_drinks">مشروبات أخرى</string>
+    <string name="home_log_cup_a11y">سجّل %2$s من %1$s</string>
+    <string name="home_logged">تم تسجيل %1$s %2$s</string>
+    <string name="home_logged_counts_as">تم تسجيل %1$s %2$s، ويُحتسب %3$s</string>
+    <string name="home_log_cup_counts_a11y">سجّل %2$s من %1$s، ويُحتسب %3$s</string>
+    <string name="home_cup_counts_as">يُحتسب %1$s</string>
+    <string name="home_why_counts">لماذا تُحتسب المشروبات بشكل مختلف</string>
+    <string name="home_undone">تمت إزالة %1$s %2$s</string>
+    <string name="home_nothing_to_undo">لا يوجد ما يمكن التراجع عنه اليوم</string>
+    <string name="home_undo">تراجع</string>
+    <string name="home_ring_title">الترطيب الحالي</string>
+    <string name="home_ring_of_goal">من %1$s اليوم</string>
+    <string name="home_banner_title">قد تتأخر التذكيرات</string>
+    <string name="home_banner_body_exact">يؤخّر Android منبّهات Wateri. اسمح بإذن \"المنبّهات والتذكيرات\" لتصلك التذكيرات في موعدها.</string>
+    <string name="home_banner_body_battery">قد يؤخّر تحسين البطارية التذكيرات عندما يعمل Wateri في الخلفية.</string>
+    <string name="home_banner_body_both">قد يؤخّر Android التذكيرات: اسمح بإذن \"المنبّهات والتذكيرات\" ودَع Wateri يعمل في الخلفية.</string>
+    <string name="home_banner_fix_exact">السماح بالمنبّهات</string>
+    <string name="home_banner_fix_battery">إعدادات البطارية</string>
+    <string name="home_banner_dismiss">إخفاء ليوم واحد</string>
+    <string name="home_grid_cups">أكوابي</string>
+    <string name="home_grid_today">سجل المشروبات</string>
+    <string name="home_grid_empty">لم تشرب شيئًا اليوم بعد. انقر على كوب لتسجيله.</string>
+    <string name="home_grid_log_a11y">%1$s، %2$s في %3$s. تعديل</string>
+
+    <string name="celebration_title">تهانينا!</string>
+    <string name="celebration_subtitle">حصلت على شارة جديدة</string>
+    <string name="celebration_achieved_on">حصلت عليها في %1$s</string>
+    <string name="celebration_share">مشاركة الشارة</string>
+    <string name="celebration_share_text">حصلت على شارة «%1$s» في واتري.</string>
+    <string name="home_quick">إضافة سريعة</string>
+    <string name="home_edit">تعديل الأكواب</string>
+    <string name="home_reminders">التذكيرات</string>
+    <string name="home_change">اختر رفيقًا</string>
+    <string name="home_time">%1$s · %2$s</string>
+    <string name="home_added">إضافة أكواب</string>
+    <string name="celebration_done">تم</string>
+    <string name="home_today">اليوم</string>
+    <string name="home_companion_a11y">%1$s، %2$s</string>
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ds_sources_title">المصادر</string>
+    <string name="ds_source_open">فتح في المتصفح</string>
+    <string name="ds_source_byline">%1$s · %2$s</string>
+    <string name="ds_source_nhs">هيئة الخدمات الصحية الوطنية البريطانية (NHS)</string>
+    <string name="ds_source_efsa">الهيئة الأوروبية لسلامة الأغذية (EFSA)</string>
+    <string name="ds_source_cdc">المراكز الأمريكية لمكافحة الأمراض والوقاية منها (CDC)</string>
+    <string name="ds_source_maughan">موغان وآخرون، المجلة الأمريكية للتغذية السريرية</string>
+    <string name="ds_source_polhuis">بولهاوس وآخرون، مجلة Nutrients</string>
+    <string name="ds_link_no_browser">لم يُعثر على متصفح لفتح الرابط.</string>
+
+    <string name="ds_counts_as">%1$s · يُحتسب %2$s</string>
+
+    <string name="ds_goal_explainer_title">كيف يُحسب هدفك</string>
+    <string name="ds_goal_explainer_intro">يقترح Wateri كمية يومية بناءً على وزنك وجنسك ومستوى نشاطك والمناخ، مع زيادة في حالتَي الحمل والرضاعة. هكذا تُجمع إجاباتك.</string>
+    <string name="ds_goal_line_baseline">الكمية الأساسية للبالغين</string>
+    <string name="ds_goal_line_weight">وزنك (%1$s)</string>
+    <string name="ds_goal_line_activity">النشاط: %1$s</string>
+    <string name="ds_goal_line_sex_male">الجنس: ذكر</string>
+    <string name="ds_goal_line_pregnancy">الحمل</string>
+    <string name="ds_goal_line_breastfeeding">الرضاعة الطبيعية</string>
+    <string name="ds_goal_line_climate">المناخ: %1$s</string>
+    <string name="ds_goal_line_rounding">التقريب</string>
+    <string name="ds_goal_line_total">الهدف اليومي المقترح</string>
+    <string name="ds_goal_explainer_manual">حدّدتَ هدفك بنفسك وهو %1$s، لذا لا يُستخدم هذا الاقتراح.</string>
+    <string name="ds_goal_explainer_limits">هذا تقدير تقريبي من معادلة ثابتة، فهي لا تعرف عمرك ولا طولك ولا حالتك الصحية، كما أن جزءًا من الماء الذي تحتاجه يأتي عادةً من الطعام.</string>
+    <string name="ds_goal_explainer_context">للمقارنة، تَعُدّ الهيئة الأوروبية لسلامة الأغذية نحو 2.0 لتر من الماء يوميًا كافيًا للنساء و2.5 لتر للرجال، من المشروبات والطعام معًا. وتنصح هيئة الخدمات الصحية البريطانية بشرب 6 إلى 8 أكواب من السوائل يوميًا.</string>
+    <string name="ds_goal_explainer_disclaimer_title">ليست نصيحة طبية</string>
+    <string name="ds_goal_explainer_disclaimer">إذا كنت تعاني من مرض في الكلى أو القلب أو الكبد، أو كنت مريضًا، أو حدّد لك طبيبك مقدار ما تشربه، فاتّبع نصيحته بدلًا من هذا التقدير.</string>
+    <string name="ds_goal_explainer_set_own">تحديد هدفي بنفسي</string>
+    <string name="ds_activity_sedentary">قليل الحركة</string>
+    <string name="ds_activity_light">نشاط خفيف</string>
+    <string name="ds_activity_moderate">نشاط متوسط</string>
+    <string name="ds_activity_very">نشاط عالٍ</string>
+    <string name="ds_climate_hot">حار</string>
+    <string name="ds_climate_cold">بارد</string>
+
+    <string name="ds_factor_explainer_title">لماذا تُحتسب المشروبات بشكل مختلف</string>
+    <string name="ds_factor_explainer_what">يجمع إجماليك اليومي ما يُحتسب من كل مشروب: كميته مضروبة في معامل الترطيب. يُحتسب الماء كاملًا بمعامل ×1.0.</string>
+    <string name="ds_factor_explainer_example">تبدأ بعض المشروبات بمعامل أقل قليلًا، مثل القهوة بمعامل ×0.9، فيُحتسب %1$s من القهوة %2$s. هذه قيمة افتراضية حذرة وليست قيمة مقيسة.</string>
+    <string name="ds_factor_explainer_study">في دراسة شملت 13 مشروبًا (مؤشر ترطيب المشروبات، 2016)، حافظت القهوة والشاي والمشروبات الغازية ومشروب رياضي على ترطيب الجسم بقدر الماء تقريبًا، وكان الحليب أفضل قليلًا.</string>
+    <string name="ds_factor_explainer_rule">لا يُحتسب أي مشروب بأكثر من كميته، لذا لا يتجاوز أي معامل ×1.0. ويمكن ضبط المشروبات التي تضيفها بنفسك بين ×0.5 و×1.0. ولم تعد المشروبات الكحولية متاحة.</string>
+    <string name="ds_factor_explainer_history">تحتفظ المشروبات التي سجّلتها قبل هذا التغيير بما احتُسب لها حينها.</string>
+</resources>

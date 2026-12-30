@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_add_cup">إضافة كوب</string>
+    <string name="settings_edit_cup">تعديل الكوب</string>
+    <string name="settings_cups_footer">اضغط مطولاً على أيقونة واتري لتسجيل كوب من الشاشة الرئيسية لهاتفك.</string>
+    <string name="settings_required">مطلوب</string>
+    <string name="settings_drink_type">نوع المشروب</string>
+    <string name="settings_hydration_impact">أثر الترطيب</string>
+    <string name="settings_factor_fixed">يحدّده نوع المشروب</string>
+    <string name="settings_factor_custom">يمكن تعديله للمشروبات المخصصة</string>
+    <string name="settings_factor_example">%1$s تُحسب %2$s من هدفك</string>
+    <string name="settings_factor_short">الترطيب ×%1$.1f</string>
+    <string name="settings_drink_amount">كمية المشروب</string>
+    <string name="settings_icon">الأيقونة</string>
+    <string name="settings_color">اللون</string>
+    <string name="settings_delete_cup">حذف الكوب</string>
+    <string name="settings_delete_cup_title">حذف “%1$s”؟</string>
+    <string name="settings_delete_cup_body">تبقى المشروبات التي سجّلتها بهذا الكوب في سجلك.</string>
+    <string name="settings_cup_error_name">أعطِ الكوب اسمًا.</string>
+    <string name="settings_cup_error_amount">أدخل سعة الكوب.</string>
+    <string name="settings_cup_error_large">لا يمكن أن تزيد سعة الكوب على 5 لترات.</string>
+
+    <string name="settings_drinks_active">المشروبات المختارة</string>
+    <string name="settings_drinks_active_sub">اضغط على المقبض أو اسحبه لتغيير الترتيب عند تسجيل مشروب.</string>
+    <string name="settings_drinks_why">لماذا تُحتسب المشروبات بشكل مختلف</string>
+    <string name="settings_add_custom_drink">إضافة مشروب مخصّص</string>
+    <string name="settings_edit_drink">تعديل المشروب</string>
+    <string name="settings_edit_drink_named">تعديل %1$s</string>
+    <string name="settings_delete_drink">حذف المشروب</string>
+    <string name="settings_delete_drink_title">حذف «%1$s»؟</string>
+    <string name="settings_delete_drink_body">سيُزال من شاشة التسجيل ومن قوائم مشروباتك. أما ما سجّلته منه من قبل فيبقى في سجلّك.</string>
+    <string name="settings_drink_name_taken">لديك مشروب بهذا الاسم بالفعل.</string>
+    <string name="settings_group_water">الماء والمشروبات الرياضية</string>
+    <string name="settings_group_coffee">القهوة</string>
+    <string name="settings_group_tea">الشاي</string>
+    <string name="settings_group_milk">الحليب ومشتقاته</string>
+    <string name="settings_group_juice">العصائر والسموذي</string>
+    <string name="settings_group_soft">المشروبات الغازية</string>
+    <string name="settings_group_other">أخرى</string>
+    <string name="settings_group_custom">مشروباتك</string>
+    <string name="settings_cups_shortcuts">أزرار التذكير</string>
+    <string name="settings_cups_shortcuts_hint">تظهر الأكواب الثلاثة الأولى في تذكيرات الشرب.</string>
+    <string name="settings_cups_order">إضافة سريعة</string>
+    <string name="settings_cups_reorder">اضغط على الكوب لتعديله. اضغط على المقبض أو اسحبه لتغيير الترتيب.</string>
+    <string name="settings_drinks_search">ابحث عن مشروب</string>
+    <string name="settings_drinks_empty">لا يوجد مشروب يطابق «%1$s».</string>
+    <string name="settings_custom_untitled">مشروبك</string>
+    <string name="settings_drinks_all">كل المشروبات</string>
+    <string name="settings_drinks_order">ترتيب (%1$d)</string>
+    <string name="settings_move_item">نقل %1$s</string>
+</resources>

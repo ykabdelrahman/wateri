@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application>
+        <!-- Shares the rendered badge PNG from cache/shared_badges with the system share sheet. -->
+        <provider
+            android:name="com.wateri.feature.achievements.share.BadgeFileProvider"
+            android:authorities="${applicationId}.achievements.share"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/achievement_share_paths" />
+        </provider>
+    </application>
+</manifest>

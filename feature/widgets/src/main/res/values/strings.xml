@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widgets_percent" translatable="false">%1$d%%</string>
+    <string name="widgets_total_percent" translatable="false">%1$s • %2$d%%</string>
+    <string name="widgets_remaining">%1$s left</string>
+    <string name="widgets_goal_reached">Goal reached</string>
+    <string name="widgets_no_cups">Add cups in Wateri</string>
+    <string name="widgets_log_cup_a11y">Log %1$s, %2$s</string>
+    <string name="widgets_progress_a11y">%1$s of %2$s, %3$d%%</string>
+
+    <string name="widgets_cup_label">Cups</string>
+    <string name="widgets_cup_description">Today\'s total with one-tap cups</string>
+    <string name="widgets_ring_label">Hydration ring</string>
+    <string name="widgets_ring_description">Current hydration as a ring</string>
+    <string name="widgets_character_label">Companion</string>
+    <string name="widgets_character_description">Your companion and today’s water level</string>
+    <string name="widgets_progress_label">Progress bar</string>
+    <string name="widgets_progress_description">Today\'s progress and what remains</string>
+
+    <!-- Static picker previews (Android 12–14; 15+ uses generated previews). -->
+    <string name="widgets_preview_total">918 ml</string>
+    <string name="widgets_preview_total_percent">918 ml • 34%</string>
+    <string name="widgets_preview_remaining">1,782 ml left</string>
+    <string name="widgets_preview_cup">250 ml</string>
+    <string name="widgets_preview_tea">180 ml</string>
+    <string name="widgets_preview_percent">34%</string>
+</resources>

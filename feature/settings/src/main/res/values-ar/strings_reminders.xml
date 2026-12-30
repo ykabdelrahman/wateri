@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_reminder_type">نوع التذكير</string>
+    <string name="settings_reminder_type_choose">اختر نوع التذكير</string>
+    <string name="settings_type_static">أوقات ثابتة</string>
+    <string name="settings_type_interval">فترات منتظمة</string>
+    <string name="settings_type_water_level">مستوى الماء</string>
+    <string name="settings_type_static_desc">حدّد موعدًا لكل تذكير.</string>
+    <string name="settings_type_interval_desc">تكرار التذكير بين وقت البدء ووقت الانتهاء.</string>
+    <string name="settings_type_water_level_desc">ذكّرني فقط عندما أتأخر عن هدف اليوم.</string>
+    <string name="settings_days_every">كل يوم</string>
+    <string name="settings_days_weekdays">أيام العمل</string>
+    <string name="settings_days_weekends">عطلة نهاية الأسبوع</string>
+    <string name="settings_days_never">أبدًا</string>
+    <string name="settings_notification_message">الرسائل</string>
+    <string name="settings_week_days">أيام التذكير</string>
+    <string name="settings_custom_reminders">تذكيرات مخصّصة</string>
+    <string name="settings_default_reminders">التذكيرات الافتراضية</string>
+    <string name="settings_delete_reminder">حذف تذكير %1$s</string>
+    <string name="settings_schedule">الجدول</string>
+    <string name="settings_start_time">وقت البداية</string>
+    <string name="settings_end_time">وقت النهاية</string>
+    <string name="settings_interval">الفاصل الزمني</string>
+    <plurals name="settings_every_minutes">
+        <item quantity="zero">كل %1$d دقيقة</item>
+        <item quantity="one">كل دقيقة</item>
+        <item quantity="two">كل دقيقتين</item>
+        <item quantity="few">كل %1$d دقائق</item>
+        <item quantity="many">كل %1$d دقيقة</item>
+        <item quantity="other">كل %1$d دقيقة</item>
+    </plurals>
+    <plurals name="settings_interval_count">
+        <item quantity="zero">لا تذكيرات في اليوم</item>
+        <item quantity="one">تذكير واحد في اليوم</item>
+        <item quantity="two">تذكيران في اليوم</item>
+        <item quantity="few">%1$d تذكيرات في اليوم</item>
+        <item quantity="many">%1$d تذكيرًا في اليوم</item>
+        <item quantity="other">%1$d تذكير في اليوم</item>
+    </plurals>
+    <string name="settings_goal_by_time">الهدف اليومي حسب الوقت</string>
+    <string name="settings_goal_by_time_sub">لا يصل التذكير إلا إذا كنت دون العلامة</string>
+
+    <string name="settings_active_messages">اختر الرسائل</string>
+    <string name="settings_messages_footer">تُختار رسالة عشوائية من الرسائل المحددة مع كل تذكير. تستخدم المعاينة اسمك وهدفك.</string>
+    <string name="settings_add_message">إضافة رسالة مخصّصة</string>
+    <string name="settings_delete_message">حذف الرسالة</string>
+    <string name="settings_message_placeholder">مثلًا: #name، كوب الآن يبقيك على المسار</string>
+    <string name="settings_placeholders_hint">انقر لإدراج قيمة تُملأ عند وصول التذكير</string>
+
+    <string name="settings_week_days_footer">أوقف التذكيرات في الأيام التي لا تحتاجها فيها، كعطلة نهاية الأسبوع.</string>
+    <string name="settings_reminder_options">خيارات التذكير</string>
+    <string name="settings_stop_at_goal">إيقاف التذكيرات عند بلوغ الهدف</string>
+    <string name="settings_stop_at_goal_footer">بمجرد بلوغ هدفك اليومي، تبقى بقية تذكيرات اليوم صامتة.</string>
+    <string name="settings_skip_reminders">تخطّي التذكيرات</string>
+    <string name="settings_skip_after_log">التخطّي بعد الشرب</string>
+    <string name="settings_snooze_for">مدة التخطّي</string>
+    <plurals name="settings_minutes">
+        <item quantity="zero">%1$d دقيقة</item>
+        <item quantity="one">دقيقة واحدة</item>
+        <item quantity="two">دقيقتان</item>
+        <item quantity="few">%1$d دقائق</item>
+        <item quantity="many">%1$d دقيقة</item>
+        <item quantity="other">%1$d دقيقة</item>
+    </plurals>
+    <plurals name="settings_skip_footer">
+        <item quantity="zero">يُتخطّى التذكير إذا سجّلت مشروبًا خلال آخر %1$d دقيقة.</item>
+        <item quantity="one">يُتخطّى التذكير إذا سجّلت مشروبًا خلال آخر دقيقة.</item>
+        <item quantity="two">يُتخطّى التذكير إذا سجّلت مشروبًا خلال آخر دقيقتين.</item>
+        <item quantity="few">يُتخطّى التذكير إذا سجّلت مشروبًا خلال آخر %1$d دقائق.</item>
+        <item quantity="many">يُتخطّى التذكير إذا سجّلت مشروبًا خلال آخر %1$d دقيقة.</item>
+        <item quantity="other">يُتخطّى التذكير إذا سجّلت مشروبًا خلال آخر %1$d دقيقة.</item>
+    </plurals>
+    <string name="settings_summary">إشعار الملخص</string>
+    <string name="settings_skip_footer_off">عند تفعيل هذا الخيار، يُتخطّى التذكير الذي يحين بعد تسجيلك مشروبًا بوقت قصير.</string>
+    <string name="settings_summary_footer">تقرير في نهاية اليوم عن كمية ما شربت، يُرسل مرة يوميًا في وقت الملخص.</string>
+    <string name="settings_summary_time">وقت الملخص</string>
+    <string name="settings_alarm_clock">معاملة التذكيرات كمنبّهات</string>
+    <string name="settings_alarm_clock_footer">تتجاوز المنبّهات موفّرات البطارية التي تؤخّر التذكيرات، لكنها تُظهر أيقونة منبّه في شريط الحالة وقد تظهر كمنبّه هاتفك التالي.</string>
+    <string name="settings_alarm_clock_auto">تلقائي</string>
+    <string name="settings_alarm_clock_auto_desc">فقط على الهواتف المعروفة بتأخير التذكيرات (Xiaomi وHuawei وHonor وOPPO وrealme وOnePlus وvivo).</string>
+    <string name="settings_alarm_clock_always">دائمًا</string>
+    <string name="settings_alarm_clock_always_desc">تظهر أيقونة منبّه في شريط الحالة، وقد تظهر التذكيرات كمنبّه هاتفك التالي.</string>
+    <string name="settings_alarm_clock_never">أبدًا</string>
+    <string name="settings_alarm_clock_never_desc">تذكيرات عادية على كل الهواتف.</string>
+
+    <string name="settings_sounds_footer">انقر على صوت لسماعه. تستخدم التذكيرات مستوى صوت الإشعارات في هاتفك، ولا تُصدر صوتًا عندما يكون الهاتف في الوضع الصامت أو وضع الاهتزاز أو وضع «عدم الإزعاج».</string>
+    <string name="settings_sounds_group_wateri">أصوات واتري</string>
+    <string name="settings_sounds_group_other">أخرى</string>
+    <string name="settings_sound_droplet">قطرة</string>
+    <string name="settings_sound_two_drops">قطرتان</string>
+    <string name="settings_sound_bubbles">فقاعات</string>
+    <string name="settings_sound_stream">خرير</string>
+    <string name="settings_sound_glass_bell">جرس زجاجي</string>
+    <string name="settings_sound_chime">أجراس</string>
+    <string name="settings_sound_marimba">ماريمبا</string>
+    <string name="settings_sound_ping">رنّة</string>
+    <string name="settings_sound_silent">صامت</string>
+    <string name="settings_sound_vibrate">الاهتزاز</string>
+    <string name="settings_sound_vibrate_footer">تهتزّ التذكيرات ما دام هذا الخيار مفعّلًا. اختر «صامت» أعلاه لتهتزّ دون صوت.</string>
+    <string name="settings_sounds_muted">هاتفك في الوضع الصامت أو وضع الاهتزاز أو وضع «عدم الإزعاج»، لذا لن تُصدر التذكيرات صوتًا الآن.</string>
+    <string name="settings_sounds_summary_note">يستخدم الملخص اليومي صوت الإشعارات الافتراضي في هاتفك.</string>
+    <string name="settings_channel_settings">إعدادات الإشعارات في النظام</string>
+
+    <string name="settings_permission_title">أذونات التذكير</string>
+    <string name="settings_permission_notifications">الإشعارات</string>
+    <string name="settings_permission_notifications_footer">مطلوب لعرض التذكيرات والإنجازات.</string>
+    <string name="settings_permission_alarms">المنبّهات والتذكيرات</string>
+    <string name="settings_permission_alarms_footer">اسمح بالتوقيت الدقيق لتقليل التأخير. يتخطّى واتري التذكيرات المتأخرة لأكثر من ساعتين.</string>
+    <string name="settings_permission_battery">تحسين البطارية</string>
+    <string name="settings_permission_battery_footer">قد تؤخّر بعض الهواتف التذكيرات عند إطفاء الشاشة. راجع قيود البطارية إذا تأخّرت تذكيراتك.</string>
+    <string name="settings_battery_unrestricted">غير مقيّد</string>
+    <string name="settings_battery_restricted">مقيّد</string>
+    <string name="settings_permission_status">الحالة</string>
+    <string name="settings_granted">ممنوح</string>
+    <string name="settings_not_granted">غير ممنوح</string>
+    <string name="settings_manage">إدارة</string>
+    <string name="settings_drink_reminders">تذكيرات الشرب</string>
+    <string name="settings_add_time">إضافة وقت</string>
+    <string name="settings_preview_sound">تشغيل معاينة</string>
+    <string name="settings_reminders_paused">متوقفة مؤقتًا</string>
+    <string name="settings_reminders_allow">السماح بالإشعارات</string>
+    <string name="settings_reminders_paused_body">جدولك محفوظ. فعّل الإشعارات لتصلك التذكيرات.</string>
+    <string name="settings_reminders_needs_permission">تحتاج إلى إذن الإشعارات</string>
+    <string name="settings_delete_message_title">حذف هذه الرسالة؟</string>
+</resources>

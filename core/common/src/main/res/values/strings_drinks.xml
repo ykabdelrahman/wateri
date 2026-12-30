@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Names of the 59 built-in drink types (DrinkCatalog). Stored names stay English; DrinkNames maps them
+     to these for display, so cups named after a drink ("Water") follow the app language too. -->
+<resources>
+    <string name="common_drink_coffee">Coffee</string>
+    <string name="common_drink_tea">Tea</string>
+    <string name="common_drink_water">Water</string>
+    <string name="common_drink_carbonated_water">Carbonated Water</string>
+    <string name="common_drink_coconut_water">Coconut Water</string>
+    <string name="common_drink_juice">Juice</string>
+    <string name="common_drink_sports_drink">Sports Drink</string>
+    <string name="common_drink_energy_drink">Energy Drink</string>
+    <string name="common_drink_protein_shake">Protein Shake</string>
+    <string name="common_drink_smoothie">Smoothie</string>
+    <string name="common_drink_milk">Milk</string>
+    <string name="common_drink_skim_milk">Skim Milk</string>
+    <string name="common_drink_hot_chocolate">Hot Chocolate</string>
+    <string name="common_drink_soup">Soup</string>
+    <string name="common_drink_soda">Soda</string>
+    <string name="common_drink_beer">Beer</string>
+    <string name="common_drink_wine">Wine</string>
+    <string name="common_drink_liquor">Liquor</string>
+    <string name="common_drink_goat_milk">Goat Milk</string>
+    <string name="common_drink_kombucha">Kombucha</string>
+    <string name="common_drink_herbal_tea">Herbal Tea</string>
+    <string name="common_drink_lemonade">Lemonade</string>
+    <string name="common_drink_soy_milk">Soy Milk</string>
+    <string name="common_drink_yogurt">Yogurt</string>
+    <string name="common_drink_ayran">Ayran</string>
+    <string name="common_drink_kefir">Kefir</string>
+    <string name="common_drink_milkshake">Milkshake</string>
+    <string name="common_drink_diet_soda">Diet Soda</string>
+    <string name="common_drink_sikhye">Sikhye</string>
+    <string name="common_drink_kvass">Kvass</string>
+    <string name="common_drink_honey">Honey</string>
+    <string name="common_drink_americano_coffee">Americano Coffee</string>
+    <string name="common_drink_espresso">Espresso</string>
+    <string name="common_drink_latte">Latte</string>
+    <string name="common_drink_cappuccino">Cappuccino</string>
+    <string name="common_drink_cold_brew">Cold Brew</string>
+    <string name="common_drink_decaf_coffee">Decaf Coffee</string>
+    <string name="common_drink_mocha">Mocha</string>
+    <string name="common_drink_black_tea">Black Tea</string>
+    <string name="common_drink_green_tea">Green Tea</string>
+    <string name="common_drink_iced_tea">Iced Tea</string>
+    <string name="common_drink_bubble_tea">Bubble Tea</string>
+    <string name="common_drink_tea_latte">Tea Latte</string>
+    <string name="common_drink_decaf_tea">Decaf Tea</string>
+    <string name="common_drink_almond_milk">Almond Milk</string>
+    <string name="common_drink_oat_milk">Oat Milk</string>
+    <string name="common_drink_rye_ginger">Rye &amp; Ginger</string>
+    <string name="common_drink_whiskey">Whiskey</string>
+    <string name="common_drink_vodka">Vodka</string>
+    <string name="common_drink_rum">Rum</string>
+    <string name="common_drink_pina_colada">Pina Colada</string>
+    <string name="common_drink_manhattan">Manhattan</string>
+    <string name="common_drink_margarita">Margarita</string>
+    <string name="common_drink_negroni">Negroni</string>
+    <string name="common_drink_mojito">Mojito</string>
+    <string name="common_drink_virgin_mojito">Virgin Mojito</string>
+    <string name="common_drink_arnold_palmer">Arnold Palmer</string>
+    <string name="common_drink_mai_tai">Mai Tai</string>
+    <string name="common_drink_chamomile_tea">Chamomile Tea</string>
+</resources>

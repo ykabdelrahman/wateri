@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Health explainers: how the goal is calculated, why drinks count differently, and the sources behind them.
+     The copy must stay modest: the goal is an estimate, never medical advice. -->
+<resources>
+    <string name="ds_sources_title">Sources</string>
+    <string name="ds_source_open">Open in browser</string>
+    <!-- "NHS · 2016": publisher, then year. -->
+    <string name="ds_source_byline">%1$s · %2$s</string>
+    <string name="ds_source_nhs">NHS (UK National Health Service)</string>
+    <string name="ds_source_efsa">European Food Safety Authority (EFSA)</string>
+    <string name="ds_source_cdc">US Centers for Disease Control and Prevention (CDC)</string>
+    <string name="ds_source_maughan">Maughan et al., American Journal of Clinical Nutrition</string>
+    <string name="ds_source_polhuis">Polhuis et al., Nutrients</string>
+    <string name="ds_link_no_browser">No browser found to open the link.</string>
+
+    <!-- "250 ml · counts as 225 ml": what was drunk, then what counted toward the goal. -->
+    <string name="ds_counts_as">%1$s · counts as %2$s</string>
+
+    <string name="ds_goal_explainer_title">How your goal is calculated</string>
+    <string name="ds_goal_explainer_intro">Wateri suggests a daily amount from your weight, sex, activity level and climate, with extra for pregnancy or breastfeeding. This is how your answers add up.</string>
+    <string name="ds_goal_line_baseline">Starting amount for an adult</string>
+    <string name="ds_goal_line_weight">Your weight (%1$s)</string>
+    <string name="ds_goal_line_activity">Activity: %1$s</string>
+    <string name="ds_goal_line_sex_male">Sex: male</string>
+    <string name="ds_goal_line_pregnancy">Pregnancy</string>
+    <string name="ds_goal_line_breastfeeding">Breastfeeding</string>
+    <string name="ds_goal_line_climate">Climate: %1$s</string>
+    <string name="ds_goal_line_rounding">Rounding</string>
+    <string name="ds_goal_line_total">Suggested daily goal</string>
+    <string name="ds_goal_plus" translatable="false">+%1$s</string>
+    <string name="ds_goal_minus" translatable="false">−%1$s</string>
+    <string name="ds_goal_explainer_manual">You set your own goal of %1$s, so this suggestion is not in use.</string>
+    <string name="ds_goal_explainer_limits">This is a rough estimate from a fixed formula. It does not know your age, height or health, and part of the water you need usually comes from food.</string>
+    <string name="ds_goal_explainer_context">For comparison, the European Food Safety Authority considers about 2.0 litres of water a day adequate for women and 2.5 litres for men, from drinks and food together. The NHS suggests 6 to 8 glasses of fluid a day.</string>
+    <string name="ds_goal_explainer_disclaimer_title">Not medical advice</string>
+    <string name="ds_goal_explainer_disclaimer">If you have a kidney, heart or liver condition, are unwell, or a doctor has told you how much to drink, follow their advice rather than this estimate.</string>
+    <string name="ds_goal_explainer_set_own">Set my own goal</string>
+    <string name="ds_activity_sedentary">Sedentary</string>
+    <string name="ds_activity_light">Lightly active</string>
+    <string name="ds_activity_moderate">Moderately active</string>
+    <string name="ds_activity_very">Very active</string>
+    <string name="ds_climate_hot">Hot</string>
+    <string name="ds_climate_cold">Cold</string>
+
+    <string name="ds_factor_explainer_title">Why drinks count differently</string>
+    <string name="ds_factor_explainer_what">Your daily total adds up what each drink counts for: its amount times a hydration factor. Water counts in full, at ×1.0.</string>
+    <string name="ds_factor_explainer_example">A few drinks start a little lower, such as coffee at ×0.9: %1$s of coffee counts as %2$s. This is a cautious default, not a measured value.</string>
+    <string name="ds_factor_explainer_study">In a study of 13 drinks (the Beverage Hydration Index, 2016), coffee, tea, soft drinks and a sports drink kept people about as hydrated as water, and milk a little better.</string>
+    <string name="ds_factor_explainer_rule">No drink counts for more than its amount, so every factor is at most ×1.0. Drinks you add yourself can be set between ×0.5 and ×1.0. Alcoholic drinks are no longer offered.</string>
+    <string name="ds_factor_explainer_history">Drinks you logged before this change keep what they counted at the time.</string>
+</resources>

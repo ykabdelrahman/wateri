@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Unit symbols shown after numbers ("250 ml"); see UnitSymbols. -->
+<resources>
+    <string name="common_unit_ml">ml</string>
+    <string name="common_unit_l">L</string>
+    <string name="common_unit_us_oz">oz</string>
+    <string name="common_unit_uk_oz">fl oz</string>
+    <string name="common_unit_kg">kg</string>
+    <string name="common_unit_lb">lb</string>
+</resources>

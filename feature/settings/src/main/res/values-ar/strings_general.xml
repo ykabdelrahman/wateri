@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_theme_colour">اللون</string>
+    <string name="settings_dark_mode">وضع العرض</string>
+    <string name="settings_theme_preview_a11y">معاينة سمة %1$s</string>
+    <string name="settings_show_calendar">عرض التاريخ والوقت</string>
+    <string name="settings_shake_to_undo">الهزّ للتراجع</string>
+    <string name="settings_shake_to_undo_sub">هزّ الهاتف لإزالة آخر مشروب</string>
+    <string name="settings_water_fill_tilt">إمالة مع الهاتف</string>
+    <string name="settings_water_fill_tilt_sub">يتحرّك الماء عند إمالة الهاتف في وضع الرفيق.</string>
+    <string name="settings_color_fill">ألوان المشروبات</string>
+    <string name="settings_color_fill_sub">اعرض كل مشروب بلونه الخاص.</string>
+    <string name="settings_group_fill">تجميع حسب المشروب</string>
+    <string name="settings_group_fill_sub">اجمع الكميات من النوع نفسه في طبقة واحدة.</string>
+
+    <string name="settings_language">اللغة</string>
+    <string name="settings_language_system">لغة النظام</string>
+    <string name="settings_language_footer">في Android 13 والإصدارات الأحدث يمكنك أيضًا تغييرها من إعدادات النظام، ضمن لغات التطبيقات.</string>
+
+    <string name="settings_units_volume">الحجم</string>
+    <string name="settings_units_volume_sub">هدفك اليومي بكل وحدة</string>
+    <string name="settings_units_weight">الوزن</string>
+    <string name="settings_unit_ml">مليلتر (مل)</string>
+    <string name="settings_unit_l">لتر (لتر)</string>
+    <string name="settings_unit_us_oz">أونصة سائلة أمريكية (أونصة)</string>
+    <string name="settings_unit_uk_oz">أونصة سائلة بريطانية (أونصة سائلة)</string>
+    <string name="settings_unit_kg">كيلوغرام (كغ)</string>
+    <string name="settings_unit_lb">رطل (رطل)</string>
+    <string name="settings_week_start_footer">يحدّد هذا الخيار أول أيام الأسبوع في السجل والتذكيرات.</string>
+
+    <string name="settings_rearm">إعادة ضبط التذكيرات الآن</string>
+    <string name="settings_rearm_footer">يُلغي كل تذكير ومنبّه بداية اليوم والملخص ثم يجدولها من جديد. مفيد بعد تغيير وقت الهاتف أو إعدادات البطارية.</string>
+    <string name="settings_rearmed">أُعيد ضبط التذكيرات</string>
+    <string name="settings_rearm_failed">تعذّرت إعادة ضبط التذكيرات. حاول مرة أخرى.</string>
+    <string name="settings_for_the_curious">للفضوليين</string>
+    <string name="settings_design_gallery">معرض التصميم</string>
+    <string name="settings_design_gallery_sub">كل لون ومكوّن وحركة بُني منها Wateri</string>
+
+    <string name="settings_about_version">الإصدار %1$s</string>
+    <string name="settings_made_free">مجاني بالكامل</string>
+    <string name="settings_made_free_body">كل الرفاق والألوان والمشروبات والتذكيرات متاحة لك. يعمل واتري دون إعلانات أو حساب أو تتبع. تبقى بياناتك على الهاتف ما لم تختر مشاركتها.</string>
+    <string name="settings_sources">المصادر العلمية</string>
+    <string name="settings_licences">التراخيص</string>
+    <string name="settings_licence_font">خط Figtree</string>
+    <string name="settings_licence_font_body">من تصميم Erik Kennedy، برخصة SIL Open Font License 1.1</string>
+    <string name="settings_licence_font_arabic">خط IBM Plex Sans Arabic</string>
+    <string name="settings_licence_font_arabic_body">حقوق النشر لشركة IBM، برخصة SIL Open Font License 1.1</string>
+    <string name="settings_licence_art">الأيقونات والرفاق والمناظر والأصوات</string>
+    <string name="settings_licence_art_body">أعمال فنية وأصوات أصلية أُنشئت لهذا المشروع، ومنشورة برخصة MIT الخاصة بالمشروع</string>
+    <string name="settings_licence_libraries">مكتبات مفتوحة المصدر</string>
+    <string name="settings_licence_libraries_body">Kotlin وAndroidX وJetpack Compose وHilt وRoom وLottie برخصة Apache License 2.0</string>
+    <!-- About › Legal & help -->
+    <string name="settings_legal">القانونية والمساعدة</string>
+    <string name="settings_privacy_policy">سياسة الخصوصية</string>
+    <string name="settings_terms">شروط الاستخدام</string>
+    <string name="settings_support">الدعم</string>
+    <!-- About › App updates -->
+    <string name="settings_updates">تحديثات التطبيق</string>
+    <string name="settings_updates_installed">الإصدار المثبّت: %1$s</string>
+    <string name="settings_updates_automatic">البحث التلقائي عن التحديثات</string>
+    <string name="settings_updates_explanation">يبحث التطبيق عند فتحه ولا يبدأ التنزيل إلا بموافقتك.</string>
+    <string name="settings_updates_available">يتوفر إصدار جديد من Wateri برقم %1$s</string>
+    <string name="settings_updates_view">عرض التحديث</string>
+    <string name="settings_updates_later">لاحقًا</string>
+    <string name="settings_updates_check">البحث عن تحديثات</string>
+    <string name="settings_updates_up_to_date">لديك أحدث إصدار</string>
+    <string name="settings_updates_new_version">الإصدار %1$s</string>
+    <string name="settings_updates_size">حجم التنزيل: %1$s</string>
+    <string name="settings_updates_download">تنزيل</string>
+    <string name="settings_updates_downloading">جارٍ التنزيل… %1$d%%</string>
+    <string name="settings_updates_verified">تم التنزيل والتحقّق</string>
+    <string name="settings_updates_install">تثبيت</string>
+    <string name="settings_updates_retry">إعادة المحاولة</string>
+    <string name="settings_updates_done">تم</string>
+    <string name="settings_updates_failed_network">تعذّر الوصول إلى خادم التحديثات. تحقّق من اتصالك وحاول مرة أخرى.</string>
+    <string name="settings_updates_failed_corrupt">تعذّر التحقّق من الملف الذي جرى تنزيله وتم تجاهله. يُرجى المحاولة مرة أخرى.</string>
+    <string name="settings_updates_no_installer">لا يوجد تطبيق على هذا الجهاز يمكنه تثبيت التحديثات.</string>
+    <string name="settings_home_controls">العرض والإيماءات</string>
+    <string name="settings_water">مستوى الماء</string>
+    <string name="settings_example">معاينة</string>
+    <string name="settings_rearming">جارٍ جدولة التذكيرات…</string>
+</resources>

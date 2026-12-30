@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_home">اليوم</string>
+    <string name="tab_history">السجل</string>
+    <string name="tab_achievements">الشارات</string>
+    <string name="tab_settings">الإعدادات</string>
+    <string name="shortcut_cup_long">سجّل %1$s %2$s</string>
+    <string name="shortcut_log_drink_short">سجّل مشروبًا</string>
+    <string name="shortcut_log_drink_long">سجّل مشروبًا آخر</string>
+</resources>

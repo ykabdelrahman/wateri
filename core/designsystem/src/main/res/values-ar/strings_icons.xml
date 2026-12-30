@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ds_icon_small_water">كوب ماء</string>
+    <string name="ds_icon_large_cup">كوب كبير</string>
+    <string name="ds_icon_glass">كوب زجاجي</string>
+    <string name="ds_icon_bottle">زجاجة</string>
+    <string name="ds_icon_mug">مجّ</string>
+    <string name="ds_icon_sports">زجاجة رياضية</string>
+    <string name="ds_icon_thermos">ترمس</string>
+    <string name="ds_icon_shot">كوب صغير</string>
+    <string name="ds_icon_pitcher">إبريق</string>
+    <string name="ds_icon_can">علبة معدنية</string>
+    <string name="ds_icon_carton">علبة كرتونية</string>
+    <string name="ds_icon_water">ماء</string>
+    <string name="ds_icon_sparkling">ماء فوار</string>
+    <string name="ds_icon_coffee">قهوة</string>
+    <string name="ds_icon_espresso">إسبريسو</string>
+    <string name="ds_icon_tea">شاي</string>
+    <string name="ds_icon_green_tea">شاي أخضر</string>
+    <string name="ds_icon_juice">عصير</string>
+    <string name="ds_icon_lemonade">ليموناضة</string>
+    <string name="ds_icon_smoothie">سموذي</string>
+    <string name="ds_icon_protein_shake">مخفوق بروتين</string>
+    <string name="ds_icon_milk">حليب</string>
+    <string name="ds_icon_hot_chocolate">شوكولاتة ساخنة</string>
+    <string name="ds_icon_coconut">جوز الهند</string>
+    <string name="ds_icon_iced">مشروب مثلج</string>
+    <string name="ds_icon_boba">شاي الفقاعات</string>
+    <string name="ds_icon_soda">مشروب غازي</string>
+    <string name="ds_icon_energy">مشروب طاقة</string>
+    <string name="ds_icon_soup">شوربة</string>
+</resources>

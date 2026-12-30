@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_title">السجل</string>
+    <string name="history_all_drinks">كل المشروبات</string>
+    <string name="history_filter_label">تصفية المشروبات: %1$s</string>
+    <string name="history_log_drink">سجّل مشروبًا</string>
+    <string name="history_tab_day_full">يوم</string>
+    <string name="history_tab_week_full">أسبوع</string>
+    <string name="history_tab_month_full">شهر</string>
+    <string name="history_tab_year_full">سنة</string>
+    <string name="history_previous">الفترة السابقة</string>
+    <string name="history_next">الفترة التالية</string>
+    <string name="history_today">اليوم</string>
+    <string name="history_yesterday">أمس</string>
+    <string name="history_back_to_today">العودة إلى اليوم</string>
+    <string name="history_total">الإجمالي</string>
+    <string name="history_average">المعدل اليومي</string>
+    <string name="history_of_goal">%1$s من %2$s</string>
+    <string name="history_goal">الهدف %1$s</string>
+    <string name="history_goal_line">الهدف</string>
+    <string name="history_goal_days">تحقيق الهدف</string>
+    <plurals name="history_goal_days_value">
+        <item quantity="zero">%1$d من %2$d يوم</item>
+        <item quantity="one">%1$d من يوم واحد</item>
+        <item quantity="two">%1$d من يومين</item>
+        <item quantity="few">%1$d من %2$d أيام</item>
+        <item quantity="many">%1$d من %2$d يومًا</item>
+        <item quantity="other">%1$d من %2$d يوم</item>
+    </plurals>
+    <string name="history_best_streak">أطول سلسلة</string>
+    <plurals name="history_days">
+        <item quantity="zero">%1$d يوم</item>
+        <item quantity="one">يوم واحد</item>
+        <item quantity="two">يومان</item>
+        <item quantity="few">%1$d أيام</item>
+        <item quantity="many">%1$d يومًا</item>
+        <item quantity="other">%1$d يوم</item>
+    </plurals>
+    <string name="history_per_hour">لكل ساعة</string>
+    <string name="history_running_total">الإجمالي التراكمي</string>
+    <string name="history_per_day">لكل يوم</string>
+    <string name="history_todays_logs">مشروبات اليوم</string>
+    <string name="history_days_logs">المشروبات</string>
+    <string name="history_view_all">عرض الكل</string>
+    <string name="history_drink_type">توزيع المشروبات</string>
+    <string name="history_other">أخرى</string>
+    <string name="history_no_logs_title">لا توجد مشروبات مسجّلة</string>
+    <string name="history_daily_goal">من الهدف</string>
+    <string name="history_why_counts">لماذا تُحتسب المشروبات بشكل مختلف</string>
+    <string name="history_edit_log">تعديل %1$s</string>
+    <string name="history_log_row">%1$s، %2$s في %3$s، %4$s من الهدف اليومي</string>
+    <string name="history_chart_day">الشرب لكل ساعة في %1$s: %2$s إجمالًا، والهدف %3$s. أكثر شرب كان في الساعة %4$s.</string>
+    <string name="history_chart_day_empty">الشرب لكل ساعة في %1$s: لم يُسجَّل شيء. الهدف %2$s.</string>
+    <plurals name="history_chart_period">
+        <item quantity="zero">%1$s: معدل %2$s يوميًا مقابل هدف %3$s، وتحقّق الهدف في %4$d من %5$d يوم.</item>
+        <item quantity="one">%1$s: معدل %2$s يوميًا مقابل هدف %3$s، وتحقّق الهدف في %4$d من يوم واحد.</item>
+        <item quantity="two">%1$s: معدل %2$s يوميًا مقابل هدف %3$s، وتحقّق الهدف في %4$d من يومين.</item>
+        <item quantity="few">%1$s: معدل %2$s يوميًا مقابل هدف %3$s، وتحقّق الهدف في %4$d من %5$d أيام.</item>
+        <item quantity="many">%1$s: معدل %2$s يوميًا مقابل هدف %3$s، وتحقّق الهدف في %4$d من %5$d يومًا.</item>
+        <item quantity="other">%1$s: معدل %2$s يوميًا مقابل هدف %3$s، وتحقّق الهدف في %4$d من %5$d يوم.</item>
+    </plurals>
+    <string name="history_donut">أنواع المشروبات: %1$s</string>
+    <string name="history_all_logs">كل المشروبات المسجّلة</string>
+    <string name="history_back">رجوع</string>
+    <string name="history_no_logs_all">أضف مشروبًا من صفحة اليوم وسيظهر هنا.</string>
+    <string name="history_filter_title">تصفية حسب المشروب</string>
+    <string name="history_empty_filter">لا توجد سجلات لهذا المشروب</string>
+    <string name="history_per_month">المتوسط اليومي لكل شهر</string>
+    <string name="history_find_drink">ابحث عن مشروب</string>
+    <string name="history_no_match">لا يوجد مشروب يطابق «%1$s».</string>
+    <string name="history_clear_filter">إلغاء تصفية المشروبات</string>
+</resources>

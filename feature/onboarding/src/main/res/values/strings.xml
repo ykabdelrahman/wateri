@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_continue">Continue</string>
+    <string name="onboarding_back">Back</string>
+
+    <string name="onboarding_welcome_title">Welcome to Wateri</string>
+    <string name="onboarding_welcome_body">Set a daily goal, log each drink and get reminders that fit your day.</string>
+
+    <string name="onboarding_value_reminders_title">A gentle reminder</string>
+    <string name="onboarding_value_reminders_body">Choose when your day starts and ends. Wateri can remind you to take a sip in between.</string>
+    <string name="onboarding_value_reminders_notification">How about a glass of water?</string>
+    <string name="onboarding_value_tracking_title">Pick a companion</string>
+    <string name="onboarding_value_tracking_body">Each drink raises the water level. You can meet all 24 companions in Settings.</string>
+    <string name="onboarding_value_drinks_title">More than water</string>
+    <string name="onboarding_value_drinks_body">Add your usual cup in one tap, or choose a drink and see how much it adds to your goal.</string>
+
+    <string name="onboarding_name_title">What is your name?</string>
+    <string name="onboarding_name_body">Optional. Wateri uses your name in your profile and reminders.</string>
+    <string name="onboarding_name_placeholder">Your name</string>
+
+    <string name="onboarding_gender_title">Choose your gender</string>
+    <string name="onboarding_gender_body">We use this to suggest a daily goal. You can adjust it before you start.</string>
+    <string name="gender_male">Male</string>
+    <string name="gender_female">Female</string>
+    <string name="gender_pregnant">Pregnant</string>
+    <string name="gender_breastfeeding">Breastfeeding</string>
+    <string name="gender_other">Other</string>
+
+    <string name="onboarding_weight_title">What is your weight?</string>
+    <string name="onboarding_weight_body">Your weight helps us estimate a starting goal.</string>
+
+    <string name="onboarding_activity_title">Activity level</string>
+    <string name="onboarding_activity_body">Choose the option closest to a typical day.</string>
+    <string name="activity_sedentary">Sedentary</string>
+    <string name="activity_sedentary_desc">Under 30 minutes of exercise</string>
+    <string name="activity_light">Lightly active</string>
+    <string name="activity_light_desc">At least 30 minutes of exercise</string>
+    <string name="activity_moderate">Moderately active</string>
+    <string name="activity_moderate_desc">About as much as walking for 1 hour and 45 minutes</string>
+    <string name="activity_very">Very active</string>
+    <string name="activity_very_desc">About as much as 4 hours of brisk walking</string>
+
+    <string name="onboarding_climate_title">Choose your climate</string>
+    <string name="onboarding_climate_body">What is the weather usually like where you spend your day?</string>
+    <string name="climate_hot">Hot</string>
+    <string name="climate_temperate">Temperate</string>
+    <string name="climate_cold">Cold</string>
+
+    <string name="onboarding_calculating_title">Finding your goal</string>
+    <string name="onboarding_calculating_body">Using your answers to suggest a daily amount.</string>
+    <string name="onboarding_check_analyzing">Analysing your answers</string>
+    <string name="onboarding_check_calculating">Calculating daily goal</string>
+    <string name="onboarding_check_reminders">Preparing your reminders</string>
+
+    <string name="onboarding_goal_title">Your daily goal</string>
+    <string name="onboarding_goal_body">Tap the amount to change it.</string>
+    <string name="onboarding_goal_edit">Edit daily goal</string>
+    <string name="onboarding_goal_how">How is this calculated?</string>
+    <string name="onboarding_change_unit">Change units</string>
+    <string name="onboarding_unit_sheet_title">Unit of measurement</string>
+    <string name="unit_ml">Millilitres</string>
+    <string name="unit_l">Litres</string>
+    <string name="unit_us_oz">US fluid ounces</string>
+    <string name="unit_uk_oz">UK fluid ounces</string>
+    <string name="onboarding_goal_sheet_title">Daily goal</string>
+    <string name="onboarding_goal_use_calculated">Use calculated goal</string>
+
+    <string name="onboarding_permission_title">Time for a sip?</string>
+    <string name="onboarding_permission_body">Allow notifications to get drink reminders. You can change the schedule at any time.</string>
+    <string name="onboarding_permission_allow">Allow notifications</string>
+    <string name="onboarding_permission_later">Not now</string>
+    <string name="onboarding_permission_ready">You\'re all set</string>
+    <string name="onboarding_permission_ready_body">Reminders are on. You can change when they arrive in Settings.</string>
+    <string name="onboarding_permission_denied_body">No problem. You can turn reminders on later in Settings.</string>
+    <string name="onboarding_exact_title">Right on time</string>
+    <string name="onboarding_exact_body">Android may delay reminders to save battery. Turn on “Alarms &amp; reminders” for more precise timing.</string>
+    <string name="onboarding_exact_action">Open settings</string>
+    <string name="onboarding_start">Start hydrating</string>
+    <string name="onboarding_skip_tour">Skip tour</string>
+    <string name="onboarding_example_title">Time for a break</string>
+    <string name="onboarding_weight_hint">Slide the scale to set your weight</string>
+</resources>

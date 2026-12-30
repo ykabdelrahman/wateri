@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:tools="http://schemas.android.com/tools">
+
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+  <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+  <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+  <uses-permission android:name="android.permission.VIBRATE" />
+  <uses-permission android:name="android.permission.WAKE_LOCK" />
+  <!-- BatteryOptimisation.requestIgnoreIntent: the system "allow in background" dialog (reminders are core). -->
+  <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+
+  <!-- OEM auto-start / background pages that BatteryOptimisation.backgroundSettingsIntent may open. -->
+  <queries>
+    <package android:name="com.transsion.phonemaster" />
+    <package android:name="com.miui.securitycenter" />
+    <package android:name="com.miui.powerkeeper" />
+    <package android:name="com.huawei.systemmanager" />
+    <package android:name="com.hihonor.systemmanager" />
+    <package android:name="com.coloros.safecenter" />
+    <package android:name="com.oppo.safe" />
+    <package android:name="com.vivo.permissionmanager" />
+    <package android:name="com.iqoo.secure" />
+    <package android:name="com.samsung.android.lool" />
+    <package android:name="com.samsung.android.sm" />
+  </queries>
+
+  <application>
+    <!-- Internal: only our own explicit PendingIntents reach these (debug builds export them for adb). -->
+    <receiver
+      android:name=".receiver.ReminderAlarmReceiver"
+      android:exported="false" />
+    <receiver
+      android:name=".receiver.QuickLogReceiver"
+      android:exported="false" />
+    <receiver
+      android:name=".receiver.DayResetReceiver"
+      android:exported="false" />
+    <receiver
+      android:name=".receiver.SummaryReceiver"
+      android:exported="false" />
+
+    <!-- System broadcasts. These actions are protected, so only the system can send them. -->
+    <receiver
+      android:name=".receiver.BootReceiver"
+      android:exported="true">
+      <intent-filter>
+        <action android:name="android.intent.action.BOOT_COMPLETED" />
+        <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+        <action android:name="android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED" />
+      </intent-filter>
+    </receiver>
+    <receiver
+      android:name=".receiver.TimeChangeReceiver"
+      android:exported="true">
+      <intent-filter>
+        <action android:name="android.intent.action.TIME_SET" />
+        <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+        <action android:name="android.intent.action.DATE_CHANGED" />
+      </intent-filter>
+    </receiver>
+
+    <!-- ReminderHealthInitializer: refresh reminder health on foreground + runtime exact-alarm receiver. -->
+    <provider
+      android:name="androidx.startup.InitializationProvider"
+      android:authorities="${applicationId}.androidx-startup"
+      android:exported="false"
+      tools:node="merge">
+      <meta-data
+        android:name="com.wateri.core.notifications.health.ReminderHealthInitializer"
+        android:value="androidx.startup" />
+    </provider>
+  </application>
+</manifest>

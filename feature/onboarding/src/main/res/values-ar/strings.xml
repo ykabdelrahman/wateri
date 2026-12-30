@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_continue">متابعة</string>
+    <string name="onboarding_back">رجوع</string>
+
+    <string name="onboarding_welcome_title">مرحبًا بك في Wateri</string>
+    <string name="onboarding_welcome_body">حدّد هدفك اليومي، وسجّل ما تشربه، واختر أوقات التذكير التي تناسبك.</string>
+
+    <string name="onboarding_value_reminders_title">تذكير لطيف</string>
+    <string name="onboarding_value_reminders_body">اختر موعد بداية يومك ونهايته، وسيذكّرك واتري بشرب الماء خلال اليوم.</string>
+    <string name="onboarding_value_reminders_notification">ما رأيك في كوب من الماء؟</string>
+    <string name="onboarding_value_tracking_title">اختر رفيقك</string>
+    <string name="onboarding_value_tracking_body">يرتفع مستوى الماء مع كل مشروب. يمكنك التعرّف على الرفاق الـ٢٤ في الإعدادات.</string>
+    <string name="onboarding_value_drinks_title">الماء وأكثر</string>
+    <string name="onboarding_value_drinks_body">سجّل كوبك المعتاد بلمسة واحدة، أو اختر مشروبًا لترى مقدار مساهمته في هدفك.</string>
+
+    <string name="onboarding_name_title">ما اسمك؟</string>
+    <string name="onboarding_name_body">اختياري. نستخدم اسمك في ملفك الشخصي والتذكيرات.</string>
+    <string name="onboarding_name_placeholder">اسمك</string>
+
+    <string name="onboarding_gender_title">اختر جنسك</string>
+    <string name="onboarding_gender_body">يساعدنا اختيارك على اقتراح هدف يومي. يمكنك تعديله قبل البدء.</string>
+    <string name="gender_male">ذكر</string>
+    <string name="gender_female">أنثى</string>
+    <string name="gender_pregnant">حامل</string>
+    <string name="gender_breastfeeding">مرضع</string>
+    <string name="gender_other">آخر</string>
+
+    <string name="onboarding_weight_title">كم وزنك؟</string>
+    <string name="onboarding_weight_body">يساعدنا وزنك على تقدير هدفك المبدئي.</string>
+
+    <string name="onboarding_activity_title">مستوى النشاط</string>
+    <string name="onboarding_activity_body">اختر ما يصف نشاطك في يوم عادي.</string>
+    <string name="activity_sedentary">قليل الحركة</string>
+    <string name="activity_sedentary_desc">أقل من ٣٠ دقيقة من التمارين</string>
+    <string name="activity_light">نشاط خفيف</string>
+    <string name="activity_light_desc">٣٠ دقيقة على الأقل من التمارين</string>
+    <string name="activity_moderate">نشاط متوسط</string>
+    <string name="activity_moderate_desc">ما يعادل المشي لمدة ساعة و٤٥ دقيقة تقريبًا</string>
+    <string name="activity_very">نشاط مرتفع</string>
+    <string name="activity_very_desc">ما يعادل المشي السريع لمدة ٤ ساعات تقريبًا</string>
+
+    <string name="onboarding_climate_title">اختر مناخك</string>
+    <string name="onboarding_climate_body">كيف يكون الطقس عادةً حيث تقضي يومك؟</string>
+    <string name="climate_hot">حار</string>
+    <string name="climate_temperate">معتدل</string>
+    <string name="climate_cold">بارد</string>
+
+    <string name="onboarding_calculating_title">نحدّد هدفك</string>
+    <string name="onboarding_calculating_body">نستخدم إجاباتك لاقتراح كمية يومية.</string>
+    <string name="onboarding_check_analyzing">تحليل إجاباتك</string>
+    <string name="onboarding_check_calculating">حساب الهدف اليومي</string>
+    <string name="onboarding_check_reminders">تجهيز تذكيراتك</string>
+
+    <string name="onboarding_goal_title">هدفك اليومي</string>
+    <string name="onboarding_goal_body">اضغط على الكمية لتعديلها.</string>
+    <string name="onboarding_goal_edit">تعديل الهدف اليومي</string>
+    <string name="onboarding_goal_how">كيف يُحسب هذا؟</string>
+    <string name="onboarding_change_unit">تغيير الوحدة</string>
+    <string name="onboarding_unit_sheet_title">وحدة القياس</string>
+    <string name="unit_ml">مليلتر</string>
+    <string name="unit_l">لتر</string>
+    <string name="unit_us_oz">أونصة سائلة أمريكية</string>
+    <string name="unit_uk_oz">أونصة سائلة بريطانية</string>
+    <string name="onboarding_goal_sheet_title">الهدف اليومي</string>
+    <string name="onboarding_goal_use_calculated">استخدام الهدف المحسوب</string>
+
+    <string name="onboarding_permission_title">هل حان وقت رشفة؟</string>
+    <string name="onboarding_permission_body">اسمح بالإشعارات لتصلك تذكيرات الشرب. يمكنك تغيير المواعيد في أي وقت.</string>
+    <string name="onboarding_permission_allow">السماح بالإشعارات</string>
+    <string name="onboarding_permission_later">ليس الآن</string>
+    <string name="onboarding_permission_ready">كل شيء جاهز</string>
+    <string name="onboarding_permission_ready_body">التذكيرات مفعّلة. يمكنك تغيير مواعيدها من الإعدادات.</string>
+    <string name="onboarding_permission_denied_body">لا بأس. يمكنك تفعيل التذكيرات لاحقًا من الإعدادات.</string>
+    <string name="onboarding_exact_title">في الموعد</string>
+    <string name="onboarding_exact_body">قد يؤخّر أندرويد التذكيرات لتوفير البطارية. فعّل «المنبّهات والتذكيرات» لمواعيد أدق.</string>
+    <string name="onboarding_exact_action">فتح الإعدادات</string>
+    <string name="onboarding_start">ابدأ الترطيب</string>
+    <string name="onboarding_skip_tour">تخطّي الجولة</string>
+    <string name="onboarding_example_title">حان وقت الاستراحة</string>
+    <string name="onboarding_weight_hint">اسحب التدريج لتحديد وزنك</string>
+</resources>

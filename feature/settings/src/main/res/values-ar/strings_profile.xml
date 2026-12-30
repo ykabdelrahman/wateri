@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_name">الاسم</string>
+    <string name="settings_name_empty">أضف اسمك</string>
+    <string name="settings_name_title">اسمك</string>
+    <string name="settings_name_placeholder">يُستخدم في التذكيرات، مثل “#name، حان وقت الشرب”</string>
+    <string name="settings_gender">الجنس</string>
+    <string name="settings_weight">الوزن</string>
+    <string name="settings_activity">مستوى النشاط</string>
+    <string name="settings_climate">المناخ</string>
+    <string name="settings_goal_title">الهدف اليومي</string>
+    <string name="settings_goal_auto_sub">مقترح بناءً على ملفك الشخصي</string>
+    <string name="settings_goal_manual_sub">هدفك الخاص</string>
+    <string name="settings_goal_how">كيف يُحسب هدفك</string>
+    <string name="settings_goal_set">تحديد هدفي الخاص</string>
+    <string name="settings_goal_use_suggested">استخدام الهدف المقترح</string>
+    <string name="settings_goal_sheet_note">بين %1$s و%2$s. يبقى هدفك ثابتًا حتى تعود إلى الهدف المقترح.</string>
+    <string name="settings_goal_note">الهدف المقترح تقدير مبني على وزنك وجنسك (بما في ذلك الحمل أو الرضاعة) ونشاطك ومناخك. استشر مختصًا صحيًا للحصول على نصيحة طبية حول الكمية المناسبة لك.</string>
+    <string name="settings_character">رفيقك</string>
+    <string name="settings_character_sub">اختر رفيقًا</string>
+    <string name="settings_characters">رفاق الماء</string>
+    <string name="settings_characters_standard">في المحيط</string>
+    <string name="settings_characters_beach">على الشاطئ</string>
+    <string name="settings_characters_relaxed">ضفة النهر</string>
+    <string name="settings_characters_business">الأعماق</string>
+    <string name="settings_characters_animals">نادي السباحة</string>
+    <string name="settings_characters_other">زوّار</string>
+
+    <string name="settings_gender_male">ذكر</string>
+    <string name="settings_gender_female">أنثى</string>
+    <string name="settings_gender_pregnant">حامل</string>
+    <string name="settings_gender_breastfeeding">مرضع</string>
+    <string name="settings_gender_other">آخر</string>
+    <string name="settings_activity_sedentary">قليل الحركة</string>
+    <string name="settings_activity_sedentary_desc">أقل من 30 دقيقة من التمارين يوميًا</string>
+    <string name="settings_activity_light">نشاط خفيف</string>
+    <string name="settings_activity_light_desc">30 دقيقة على الأقل من التمارين كل يوم</string>
+    <string name="settings_activity_moderate">نشاط متوسط</string>
+    <string name="settings_activity_moderate_desc">ما يعادل المشي ساعة و45 دقيقة كل يوم</string>
+    <string name="settings_activity_very">نشاط عالٍ</string>
+    <string name="settings_activity_very_desc">ما يعادل المشي السريع 4 ساعات كل يوم</string>
+    <string name="settings_climate_hot">حار</string>
+    <string name="settings_climate_hot_desc">تتعرّق أكثر، فتحتاج إلى ماء أكثر</string>
+    <string name="settings_climate_temperate">معتدل</string>
+    <string name="settings_climate_temperate_desc">أيام لطيفة، بلا تعديل</string>
+    <string name="settings_climate_cold">بارد</string>
+    <string name="settings_climate_cold_desc">الهواء البارد الجاف يحتاج إلى ماء لتدفئته</string>
+    <string name="settings_preview_empty">فارغ</string>
+    <string name="settings_preview_half">النصف</string>
+    <string name="settings_preview_full">ممتلئ</string>
+    <string name="settings_preview">معاينة مستوى الماء</string>
+    <string name="settings_friend_name">%1$s · %2$s</string>
+    <string name="settings_personal">بياناتك</string>
+</resources>

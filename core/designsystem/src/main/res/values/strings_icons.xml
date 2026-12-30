@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ds_icon_small_water">water glass</string>
+    <string name="ds_icon_large_cup">large cup</string>
+    <string name="ds_icon_glass">glass</string>
+    <string name="ds_icon_bottle">bottle</string>
+    <string name="ds_icon_mug">mug</string>
+    <string name="ds_icon_sports">sports bottle</string>
+    <string name="ds_icon_thermos">thermos</string>
+    <string name="ds_icon_shot">small glass</string>
+    <string name="ds_icon_pitcher">pitcher</string>
+    <string name="ds_icon_can">can</string>
+    <string name="ds_icon_carton">carton</string>
+    <string name="ds_icon_water">water</string>
+    <string name="ds_icon_sparkling">sparkling water</string>
+    <string name="ds_icon_coffee">coffee</string>
+    <string name="ds_icon_espresso">espresso</string>
+    <string name="ds_icon_tea">tea</string>
+    <string name="ds_icon_green_tea">green tea</string>
+    <string name="ds_icon_juice">juice</string>
+    <string name="ds_icon_lemonade">lemonade</string>
+    <string name="ds_icon_smoothie">smoothie</string>
+    <string name="ds_icon_protein_shake">protein shake</string>
+    <string name="ds_icon_milk">milk</string>
+    <string name="ds_icon_hot_chocolate">hot chocolate</string>
+    <string name="ds_icon_coconut">coconut</string>
+    <string name="ds_icon_iced">iced drink</string>
+    <string name="ds_icon_boba">bubble tea</string>
+    <string name="ds_icon_soda">soda</string>
+    <string name="ds_icon_energy">energy drink</string>
+    <string name="ds_icon_soup">soup</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widgets_remaining">يتبقى %1$s</string>
+    <string name="widgets_goal_reached">تحقّق الهدف</string>
+    <string name="widgets_no_cups">أضف أكوابًا في Wateri</string>
+    <string name="widgets_log_cup_a11y">سجّل %1$s، %2$s</string>
+    <string name="widgets_progress_a11y">%1$s من %2$s، %3$d%%</string>
+
+    <string name="widgets_cup_label">الأكواب</string>
+    <string name="widgets_cup_description">إجمالي اليوم مع أكواب بنقرة واحدة</string>
+    <string name="widgets_ring_label">حلقة الترطيب</string>
+    <string name="widgets_ring_description">الترطيب الحالي على شكل حلقة</string>
+    <string name="widgets_character_label">رفيقك</string>
+    <string name="widgets_character_description">رفيقك ومستوى الماء اليوم</string>
+    <string name="widgets_progress_label">شريط التقدّم</string>
+    <string name="widgets_progress_description">تقدّم اليوم وما تبقّى</string>
+
+    <string name="widgets_preview_total">918 مل</string>
+    <string name="widgets_preview_total_percent">918 مل • 34%</string>
+    <string name="widgets_preview_remaining">يتبقى 1,782 مل</string>
+    <string name="widgets_preview_cup">250 مل</string>
+    <string name="widgets_preview_tea">180 مل</string>
+    <string name="widgets_preview_percent">٣٤٪</string>
+</resources>

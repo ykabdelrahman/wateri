@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug only: export the internal receivers so docs/REMINDERS_TESTING.md can fire them with `adb shell am broadcast`. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:tools="http://schemas.android.com/tools">
+
+  <application>
+    <receiver
+      android:name=".receiver.ReminderAlarmReceiver"
+      android:exported="true"
+      tools:ignore="ExportedReceiver"
+      tools:replace="android:exported" />
+    <receiver
+      android:name=".receiver.QuickLogReceiver"
+      android:exported="true"
+      tools:ignore="ExportedReceiver"
+      tools:replace="android:exported" />
+    <receiver
+      android:name=".receiver.DayResetReceiver"
+      android:exported="true"
+      tools:ignore="ExportedReceiver"
+      tools:replace="android:exported" />
+    <receiver
+      android:name=".receiver.SummaryReceiver"
+      android:exported="true"
+      tools:ignore="ExportedReceiver"
+      tools:replace="android:exported" />
+  </application>
+</manifest>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="log_title_other">تسجيل مشروب</string>
+    <string name="log_title_edit">تعديل المشروب</string>
+    <string name="log_search">ابحث عن مشروب</string>
+    <string name="log_close">إغلاق</string>
+    <string name="log_add">إضافة مشروب</string>
+    <string name="log_save">حفظ التغييرات</string>
+    <string name="log_delete">حذف</string>
+    <string name="log_no_match">لا توجد مشروبات تطابق \"%1$s\"</string>
+    <string name="log_not_found">لم يعد هذا المشروب موجودًا في سجلك.</string>
+    
+    <string name="log_cancel">إلغاء</string>
+    <string name="log_amount_a11y">الكمية %1$s من %2$s</string>
+    <string name="log_counts_as">يُحتسب %1$s</string>
+    <string name="log_delete_title">حذف المشروب؟</string>
+    <string name="log_delete_body">سيُحذف هذا المشروب من السجل ومن إجمالي اليوم.</string>
+    <string name="log_today">اليوم</string>
+    <string name="log_search_close">إغلاق البحث</string>
+    <string name="log_presets">الكميات الشائعة</string>
+</resources>

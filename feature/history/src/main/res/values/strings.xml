@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_title">History</string>
+    <string name="history_all_drinks">All drinks</string>
+    <string name="history_filter_label">Drink filter: %1$s</string>
+    <string name="history_log_drink">Log a drink</string>
+    <string name="history_tab_day_full">Day</string>
+    <string name="history_tab_week_full">Week</string>
+    <string name="history_tab_month_full">Month</string>
+    <string name="history_tab_year_full">Year</string>
+    <string name="history_previous">Previous period</string>
+    <string name="history_next">Next period</string>
+    <string name="history_today">Today</string>
+    <string name="history_yesterday">Yesterday</string>
+    <string name="history_back_to_today">Back to today</string>
+    <string name="history_total">Total</string>
+    <string name="history_average">Daily average</string>
+    <string name="history_of_goal">%1$s of %2$s</string>
+    <string name="history_goal">Goal %1$s</string>
+    <string name="history_goal_line">Goal</string>
+    <string name="history_goal_days">Goal met</string>
+    <plurals name="history_goal_days_value">
+        <item quantity="one">%1$d of %2$d day</item>
+        <item quantity="other">%1$d of %2$d days</item>
+    </plurals>
+    <string name="history_best_streak">Best streak</string>
+    <plurals name="history_days">
+        <item quantity="one">%1$d day</item>
+        <item quantity="other">%1$d days</item>
+    </plurals>
+    <string name="history_per_hour">Per hour</string>
+    <string name="history_running_total">Running total</string>
+    <string name="history_per_day">Per day</string>
+    <string name="history_todays_logs">Today’s drinks</string>
+    <string name="history_days_logs">Drinks</string>
+    <string name="history_view_all">View all</string>
+    <string name="history_drink_type">Drink breakdown</string>
+    <string name="history_other">Other</string>
+    <string name="history_no_logs_title">No drinks logged</string>
+    <string name="history_daily_goal">of goal</string>
+    <string name="history_why_counts">Why drinks count differently</string>
+    <string name="history_edit_log">Edit %1$s</string>
+    <string name="history_log_row">%1$s, %2$s at %3$s, %4$s of daily goal</string>
+    <string name="history_chart_day">Hourly intake for %1$s: %2$s in total, goal %3$s. Most in the %4$s hour.</string>
+    <string name="history_chart_day_empty">Hourly intake for %1$s: nothing logged. Goal %2$s.</string>
+    <plurals name="history_chart_period">
+        <item quantity="one">%1$s: average %2$s a day against a goal of %3$s, goal met on %4$d of %5$d day.</item>
+        <item quantity="other">%1$s: average %2$s a day against a goal of %3$s, goal met on %4$d of %5$d days.</item>
+    </plurals>
+    <string name="history_donut">Drink types: %1$s</string>
+    <string name="history_donut_part" translatable="false">%1$s %2$s</string>
+    <string name="history_all_logs">All logged drinks</string>
+    <string name="history_back">Back</string>
+    <string name="history_no_logs_all">Add a drink on the Today tab and it will show up here.</string>
+    <string name="history_day_total" translatable="false">%1$s · %2$s</string>
+    <string name="history_filter_title">Filter by drink</string>
+    <string name="history_empty_filter">No entries for this drink</string>
+    <string name="history_per_month">Daily average by month</string>
+    <string name="history_find_drink">Find a drink</string>
+    <string name="history_no_match">No drinks match “%1$s”.</string>
+    <string name="history_clear_filter">Clear drink filter</string>
+</resources>

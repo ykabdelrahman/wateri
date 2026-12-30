@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Common -->
+    <string name="settings_back">رجوع</string>
+    <string name="settings_cancel">إلغاء</string>
+    <string name="settings_continue">متابعة</string>
+    <string name="settings_save">حفظ</string>
+    <string name="settings_add">إضافة</string>
+    <string name="settings_delete">حذف</string>
+    <string name="settings_on">مفعّل</string>
+    <string name="settings_off">متوقف</string>
+    <string name="settings_allowed">مسموح</string>
+    <string name="settings_move_up">نقل لأعلى</string>
+    <string name="settings_move_down">نقل لأسفل</string>
+
+    <!-- Home -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_search">ابحث في الإعدادات</string>
+    <string name="settings_search_empty_title">لا توجد نتائج</string>
+    <string name="settings_search_empty_body">لا يوجد إعداد يطابق “%1$s”. جرّب كلمة أقصر.</string>
+    <string name="settings_section_profile">الملف الشخصي</string>
+    <string name="settings_section_profile_sub">اضبط هدفك اليومي والمزيد</string>
+    <string name="settings_section_notifications">الإشعارات</string>
+    <string name="settings_section_notifications_sub">اختر طريقة تذكيرك</string>
+    <string name="settings_section_cups">الأكواب والمشروبات</string>
+    <string name="settings_section_appearance">المظهر</string>
+    <string name="settings_section_general">عام</string>
+    <string name="settings_section_data">البيانات</string>
+    <string name="settings_section_data_sub">كل شيء يبقى على هذا الهاتف</string>
+    <string name="settings_section_about">حول</string>
+    <string name="settings_profile_unnamed">ملفك الشخصي</string>
+    <string name="settings_profile_goal">هدفك اليومي %1$s</string>
+
+    <string name="settings_reminders">التذكيرات</string>
+    <string name="settings_notification_sounds">أصوات الإشعارات</string>
+    <string name="settings_achievements">إشعارات الشارات</string>
+    <string name="settings_stickers">ملصقات في الإشعارات</string>
+    <string name="settings_permission">إذن الإشعارات</string>
+    <string name="settings_my_cups">أكوابي</string>
+    <string name="settings_other_drinks">مشروبات أخرى</string>
+    <string name="settings_theme">السمة</string>
+    <string name="settings_home_screen">الشاشة الرئيسية</string>
+    <string name="settings_units">الوحدات</string>
+    <string name="settings_week_start">بداية الأسبوع</string>
+    <string name="settings_day_reset">وقت بداية اليوم</string>
+    <string name="settings_reset_data">مسح البيانات</string>
+    <string name="settings_sounds">أصوات التطبيق</string>
+    <string name="settings_haptics">الاهتزاز</string>
+    <string name="settings_advanced">متقدّم</string>
+    <string name="settings_export_csv">تصدير CSV</string>
+    <string name="settings_share_csv">مشاركة السجل بصيغة CSV</string>
+    <string name="settings_import_csv">استيراد CSV</string>
+    <string name="settings_backup">نسخ احتياطي</string>
+    <string name="settings_restore">استعادة نسخة احتياطية</string>
+    <string name="settings_about">حول Wateri</string>
+
+    <!-- Reset / restore -->
+    <string name="settings_reset_title">مسح البيانات؟</string>
+    <string name="settings_reset_body">سيؤدي هذا إلى حذف كل المشروبات المسجّلة وكل تقدّمك في الإنجازات. يبقى ملفك الشخصي وأكوابك وإعداداتك كما هي.</string>
+    <string name="settings_reset_title_2">هل أنت متأكد؟</string>
+    <string name="settings_reset_body_2">لا يمكن التراجع عن هذا. أنشئ نسخة احتياطية أولًا إن كنت قد تحتاج إلى سجلك لاحقًا.</string>
+    <string name="settings_reset_confirm">حذف السجل</string>
+    <string name="settings_restore_title">استعادة هذه النسخة الاحتياطية؟</string>
+    <string name="settings_restore_body">سيُستبدل سجلك الحالي وأكوابك وتذكيراتك وإعداداتك بمحتوى النسخة الاحتياطية.</string>
+    <string name="settings_restore_confirm">استعادة</string>
+
+    <!-- Data outcomes -->
+    <string name="settings_msg_exported">تم تصدير السجل</string>
+    <plurals name="settings_msg_imported">
+        <item quantity="zero">لم يُستورد أي مشروب</item>
+        <item quantity="one">تم استيراد مشروب واحد</item>
+        <item quantity="two">تم استيراد مشروبين</item>
+        <item quantity="few">تم استيراد %1$d مشروبات</item>
+        <item quantity="many">تم استيراد %1$d مشروبًا</item>
+        <item quantity="other">تم استيراد %1$d مشروب</item>
+    </plurals>
+    <plurals name="settings_msg_imported_skipped">
+        <item quantity="zero">لم يُستورد أي مشروب، وتم تخطّي %2$d من الأسطر غير المقروءة</item>
+        <item quantity="one">تم استيراد مشروب واحد، وتخطّي %2$d من الأسطر غير المقروءة</item>
+        <item quantity="two">تم استيراد مشروبين، وتخطّي %2$d من الأسطر غير المقروءة</item>
+        <item quantity="few">تم استيراد %1$d مشروبات، وتخطّي %2$d من الأسطر غير المقروءة</item>
+        <item quantity="many">تم استيراد %1$d مشروبًا، وتخطّي %2$d من الأسطر غير المقروءة</item>
+        <item quantity="other">تم استيراد %1$d مشروب، وتخطّي %2$d من الأسطر غير المقروءة</item>
+    </plurals>
+    <plurals name="settings_msg_imported_duplicates">
+        <item quantity="zero">لم يُستورد أي مشروب، وتم تخطّي %2$d موجودة في سجلك</item>
+        <item quantity="one">تم استيراد مشروب واحد، وتخطّي %2$d موجودة في سجلك</item>
+        <item quantity="two">تم استيراد مشروبين، وتخطّي %2$d موجودة في سجلك</item>
+        <item quantity="few">تم استيراد %1$d مشروبات، وتخطّي %2$d موجودة في سجلك</item>
+        <item quantity="many">تم استيراد %1$d مشروبًا، وتخطّي %2$d موجودة في سجلك</item>
+        <item quantity="other">تم استيراد %1$d مشروب، وتخطّي %2$d موجودة في سجلك</item>
+    </plurals>
+    <plurals name="settings_msg_imported_duplicates_skipped">
+        <item quantity="zero">لم يُستورد أي مشروب، وتم تخطّي %2$d موجودة في سجلك و%3$d من الأسطر غير المقروءة</item>
+        <item quantity="one">تم استيراد مشروب واحد، وتخطّي %2$d موجودة في سجلك و%3$d من الأسطر غير المقروءة</item>
+        <item quantity="two">تم استيراد مشروبين، وتخطّي %2$d موجودة في سجلك و%3$d من الأسطر غير المقروءة</item>
+        <item quantity="few">تم استيراد %1$d مشروبات، وتخطّي %2$d موجودة في سجلك و%3$d من الأسطر غير المقروءة</item>
+        <item quantity="many">تم استيراد %1$d مشروبًا، وتخطّي %2$d موجودة في سجلك و%3$d من الأسطر غير المقروءة</item>
+        <item quantity="other">تم استيراد %1$d مشروب، وتخطّي %2$d موجودة في سجلك و%3$d من الأسطر غير المقروءة</item>
+    </plurals>
+    <string name="settings_msg_backed_up">تم حفظ النسخة الاحتياطية</string>
+    <string name="settings_msg_restored">تمت استعادة النسخة الاحتياطية</string>
+    <string name="settings_msg_restore_invalid">هذا الملف ليس نسخة احتياطية من Wateri. لم يتغيّر شيء.</string>
+    <string name="settings_msg_reset">تم حذف السجل</string>
+    <string name="settings_msg_file_failed">تعذّرت قراءة الملف أو الكتابة فيه. جرّب مكانًا آخر.</string>
+    <string name="settings_msg_restore_failed">تعذّرت استعادة هذه النسخة الاحتياطية. يُرجى المحاولة مرة أخرى.</string>
+    <string name="settings_msg_failed">حدث خطأ ما. يُرجى المحاولة مرة أخرى.</string>
+
+    <!-- Appearance labels -->
+    <string name="settings_layout_character">رفيق</string>
+    <string name="settings_layout_ring">حلقة</string>
+    <string name="settings_layout_grid">شبكة</string>
+    <string name="settings_dark_system">حسب النظام</string>
+    <string name="settings_dark_light">فاتح</string>
+    <string name="settings_dark_dark">داكن</string>
+    <string name="settings_sound_default">الصوت الافتراضي للهاتف</string>
+</resources>

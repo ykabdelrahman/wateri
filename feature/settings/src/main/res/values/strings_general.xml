@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_theme_colour">Colour</string>
+    <string name="settings_dark_mode">Display mode</string>
+    <string name="settings_theme_preview_a11y">Preview of the %1$s theme</string>
+    <string name="settings_show_calendar">Show date and time</string>
+    <string name="settings_shake_to_undo">Shake to undo</string>
+    <string name="settings_shake_to_undo_sub">Shake the phone to remove your last drink</string>
+    <string name="settings_water_fill_tilt">Tilt with phone</string>
+    <string name="settings_water_fill_tilt_sub">Move the water as you tilt your phone in the Companion layout.</string>
+    <string name="settings_color_fill">Drink colours</string>
+    <string name="settings_color_fill_sub">Show each drink in its own colour.</string>
+    <string name="settings_group_fill">Group by drink</string>
+    <string name="settings_group_fill_sub">Combine all servings of the same drink into one band.</string>
+
+    <string name="settings_language">Language</string>
+    <string name="settings_language_system">System default</string>
+    <string name="settings_language_footer">On Android 13 and later you can also change this in the system settings, under App languages.</string>
+    <!-- Languages offered in Settings, as BCP 47 tags; keep in step with res/xml/locales_config.xml in :app. -->
+    <string-array name="settings_language_tags" translatable="false">
+        <item>en</item>
+        <item>ar</item>
+    </string-array>
+
+    <string name="settings_units_volume">Volume</string>
+    <string name="settings_units_volume_sub">Your daily goal in each unit</string>
+    <string name="settings_units_weight">Weight</string>
+    <string name="settings_unit_ml">Millilitres (ml)</string>
+    <string name="settings_unit_l">Litres (L)</string>
+    <string name="settings_unit_us_oz">US fluid ounces (oz)</string>
+    <string name="settings_unit_uk_oz">UK fluid ounces (fl oz)</string>
+    <string name="settings_unit_kg">Kilograms (kg)</string>
+    <string name="settings_unit_lb">Pounds (lb)</string>
+    <string name="settings_week_start_footer">This sets the first day of the week in History and Reminders.</string>
+
+    <string name="settings_rearm">Re-arm reminders now</string>
+    <string name="settings_rearm_footer">Cancels and schedules every reminder, day-reset and summary alarm again. Useful after changing the phone’s time or battery settings.</string>
+    <string name="settings_rearmed">Reminders re-armed</string>
+    <string name="settings_rearm_failed">Couldn’t re-arm reminders. Try again.</string>
+    <string name="settings_for_the_curious">For the curious</string>
+    <string name="settings_design_gallery">Design gallery</string>
+    <string name="settings_design_gallery_sub">Every colour, component and animation Wateri is built from</string>
+
+    <string name="settings_about_name" translatable="false">Wateri</string>
+    <string name="settings_about_version">Version %1$s</string>
+    <string name="settings_made_free">Made free</string>
+    <string name="settings_made_free_body">All companions, colours, drinks and reminders are included. Wateri runs without ads, accounts or tracking. Your data stays on your phone unless you choose to share it.</string>
+    <string name="settings_sources">Scientific sources</string>
+    <string name="settings_licences">Licences</string>
+    <string name="settings_licence_font">Figtree typeface</string>
+    <string name="settings_licence_font_body">By Erik Kennedy, SIL Open Font License 1.1</string>
+    <string name="settings_licence_font_arabic">IBM Plex Sans Arabic typeface</string>
+    <string name="settings_licence_font_arabic_body">Copyright IBM Corp., SIL Open Font License 1.1</string>
+    <string name="settings_licence_art">Icons, companions, scenery and sounds</string>
+    <string name="settings_licence_art_body">Original artwork and sounds created for this project, released under the project\'s MIT licence</string>
+    <string name="settings_licence_libraries">Open-source libraries</string>
+    <string name="settings_licence_libraries_body">Kotlin, AndroidX, Jetpack Compose, Hilt, Room and Lottie under the Apache License 2.0</string>
+    <!-- About › Legal & help: pages that open on wateri.vercel.app in the browser (docs/UPDATES.md) -->
+    <string name="settings_legal">Legal &amp; help</string>
+    <string name="settings_privacy_policy">Privacy policy</string>
+    <string name="settings_terms">Terms of use</string>
+    <string name="settings_support">Support</string>
+    <!-- About › App updates: the in-app updater (docs/UPDATES.md) -->
+    <string name="settings_updates">App updates</string>
+    <string name="settings_updates_installed">Installed version: %1$s</string>
+    <string name="settings_updates_automatic">Automatically check for updates</string>
+    <string name="settings_updates_explanation">Check when Wateri opens. Downloads always wait for you.</string>
+    <string name="settings_updates_available">Wateri %1$s is available</string>
+    <string name="settings_updates_view">View update</string>
+    <string name="settings_updates_later">Later</string>
+    <string name="settings_updates_check">Check for updates</string>
+    <string name="settings_updates_up_to_date">You have the latest version</string>
+    <string name="settings_updates_new_version">Version %1$s</string>
+    <string name="settings_updates_size">Download size: %1$s</string>
+    <string name="settings_updates_download">Download</string>
+    <string name="settings_updates_downloading">Downloading… %1$d%%</string>
+    <string name="settings_updates_verified">Downloaded and verified</string>
+    <string name="settings_updates_install">Install</string>
+    <string name="settings_updates_retry">Try again</string>
+    <string name="settings_updates_done">Done</string>
+    <string name="settings_updates_failed_network">Couldn’t reach the update server. Check your connection and try again.</string>
+    <string name="settings_updates_failed_corrupt">The download couldn’t be verified and was discarded. Please try again.</string>
+    <string name="settings_updates_no_installer">No app on this device can install updates.</string>
+    <string name="settings_home_controls">Display and gestures</string>
+    <string name="settings_water">Water level</string>
+    <string name="settings_example">Preview</string>
+    <string name="settings_rearming">Scheduling reminders…</string>
+</resources>

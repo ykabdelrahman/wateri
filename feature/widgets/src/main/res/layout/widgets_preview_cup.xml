@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+  android:layout_width="match_parent"
+  android:layout_height="match_parent"
+  android:background="@drawable/widgets_preview_background"
+  android:padding="7dp">
+
+  <LinearLayout
+    android:id="@+id/widgets_preview_header"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:text="@string/widgets_preview_total_percent"
+      android:textColor="#FF112E48"
+      android:textSize="14sp"
+      android:textStyle="bold" />
+
+    <TextView
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:text="@string/widgets_preview_remaining"
+      android:textColor="#FF49647A"
+      android:textSize="12sp" />
+
+    <ImageView
+      android:layout_width="match_parent"
+      android:layout_height="5dp"
+      android:layout_marginVertical="4dp"
+      android:importantForAccessibility="no"
+      android:scaleType="fitXY"
+      android:src="@drawable/widgets_preview_bar" />
+  </LinearLayout>
+
+  <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_below="@id/widgets_preview_header"
+    android:baselineAligned="false"
+    android:orientation="horizontal">
+
+    <LinearLayout
+      android:layout_width="0dp"
+      android:layout_height="match_parent"
+      android:layout_marginEnd="4dp"
+      android:layout_weight="1"
+      android:background="@drawable/widgets_preview_cup_tile"
+      android:gravity="center"
+      android:orientation="vertical">
+
+      <ImageView
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/widgets_preview_water" />
+
+      <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:text="@string/widgets_preview_cup"
+        android:textColor="#FF112E48"
+        android:textSize="11sp" />
+    </LinearLayout>
+
+    <LinearLayout
+      android:layout_width="0dp"
+      android:layout_height="match_parent"
+      android:layout_weight="1"
+      android:background="@drawable/widgets_preview_tea_tile"
+      android:gravity="center"
+      android:orientation="vertical">
+
+      <ImageView
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/widgets_preview_tea" />
+
+      <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:text="@string/widgets_preview_tea"
+        android:textColor="#FF112E48"
+        android:textSize="11sp" />
+    </LinearLayout>
+  </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Achievement titles and descriptions (unlock rules), shared by Home's celebration sheet and the Achievements tab. -->
+<resources>
+    <string name="ds_achievement_first_drink">First Drink Logged</string>
+    <string name="ds_achievement_first_drink_desc">Log your very first drink.</string>
+    <string name="ds_achievement_daily_goal">Daily Goal</string>
+    <string name="ds_achievement_daily_goal_desc">Reach your daily hydration goal. It resets every day.</string>
+    <string name="ds_achievement_perfect_week">Perfect Week</string>
+    <string name="ds_achievement_perfect_week_desc">Reach your goal 7 days in a row.</string>
+    <string name="ds_achievement_habit">Hydration Habit Evolved</string>
+    <string name="ds_achievement_habit_desc">Reach your goal 21 days in a row. Drinking water is a habit now.</string>
+    <string name="ds_achievement_shared">Progress Shared</string>
+    <string name="ds_achievement_shared_desc">Share your progress or a badge with someone.</string>
+    <string name="ds_achievement_overachiever_1">Overachiever I</string>
+    <string name="ds_achievement_overachiever_1_desc" formatted="false">Beat your goal by 15% on 5 days in a row.</string>
+    <string name="ds_achievement_overachiever_2">Overachiever II</string>
+    <string name="ds_achievement_overachiever_2_desc" formatted="false">Beat your goal by 15% on 28 days in a row.</string>
+    <plurals name="ds_achievement_barrels">
+        <item quantity="one">%1$d Barrel</item>
+        <item quantity="other">%1$d Barrels</item>
+    </plurals>
+    <plurals name="ds_achievement_barrels_desc">
+        <item quantity="one">Hydrate %2$s in total: %1$d barrel.</item>
+        <item quantity="other">Hydrate %2$s in total: %1$d barrels.</item>
+    </plurals>
+    <plurals name="ds_achievement_goal_days">
+        <item quantity="one">%1$d Day at Goal</item>
+        <item quantity="other">%1$d Days at Goal</item>
+    </plurals>
+    <plurals name="ds_achievement_goal_days_desc">
+        <item quantity="one">Reach your goal %1$d day in a row.</item>
+        <item quantity="other">Reach your goal %1$d days in a row.</item>
+    </plurals>
+    <plurals name="ds_achievement_anniversary">
+        <item quantity="one">%1$d Year Anniversary</item>
+        <item quantity="other">%1$d Year Anniversary</item>
+    </plurals>
+    <plurals name="ds_achievement_anniversary_desc">
+        <item quantity="one">Hydrate with Wateri for %1$d year.</item>
+        <item quantity="other">Hydrate with Wateri for %1$d years.</item>
+    </plurals>
+    <string name="ds_achievement_new_cup">New Cup</string>
+    <string name="ds_achievement_new_cup_desc">Create a cup of your own.</string>
+    <string name="ds_achievement_other_drink">Something Different</string>
+    <string name="ds_achievement_other_drink_desc">Log a drink other than water.</string>
+</resources>

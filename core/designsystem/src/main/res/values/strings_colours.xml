@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ds_colour_lake_blue">Lake blue</string>
+    <string name="ds_colour_aqua">Aqua</string>
+    <string name="ds_colour_teal">Teal</string>
+    <string name="ds_colour_navy_blue">Navy blue</string>
+    <string name="ds_colour_violet">Violet</string>
+    <string name="ds_colour_mint_green">Mint green</string>
+    <string name="ds_colour_lime_green">Lime green</string>
+    <string name="ds_colour_emerald">Emerald</string>
+    <string name="ds_colour_leaf_green">Leaf green</string>
+    <string name="ds_colour_olive">Olive</string>
+    <string name="ds_colour_lemon">Lemon</string>
+    <string name="ds_colour_gold">Gold</string>
+    <string name="ds_colour_amber">Amber</string>
+    <string name="ds_colour_orange">Orange</string>
+    <string name="ds_colour_peach">Peach</string>
+    <string name="ds_colour_coral">Coral</string>
+    <string name="ds_colour_cherry_red">Cherry red</string>
+    <string name="ds_colour_pink">Pink</string>
+    <string name="ds_colour_purple">Purple</string>
+    <string name="ds_colour_lilac">Lilac</string>
+    <string name="ds_colour_sand">Sand</string>
+    <string name="ds_colour_mocha">Mocha</string>
+    <string name="ds_colour_sienna">Sienna</string>
+    <string name="ds_colour_cinnamon">Cinnamon</string>
+    <string name="ds_colour_cocoa">Cocoa</string>
+    <string name="ds_colour_silver">Silver</string>
+    <string name="ds_colour_blue_grey">Blue grey</string>
+    <string name="ds_colour_slate_grey">Slate grey</string>
+    <string name="ds_colour_coffee_brown">Coffee brown</string>
+    <string name="ds_colour_espresso">Espresso</string>
+    <string name="ds_colour_current">Current colour</string>
+</resources>

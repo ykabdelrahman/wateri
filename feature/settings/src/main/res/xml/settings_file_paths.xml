@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="settings_exports" path="settings_exports/" />
+    <!-- Downloaded update APKs handed to the system installer (see update/UpdateEnvironment.kt). -->
+    <cache-path name="update_downloads" path="update_downloads/" />
+</paths>

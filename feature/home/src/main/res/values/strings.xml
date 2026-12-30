@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_summary" translatable="false">%1$s • %2$s</string>
+    <string name="home_remaining">%1$s left</string>
+    <string name="home_goal_reached">Goal reached</string>
+    <string name="home_progress_a11y">%1$s of %2$s, %3$s</string>
+    <string name="home_add_drink">Log a drink</string>
+    <string name="home_close_picker">Close cup picker</string>
+    <string name="home_other_drinks">Other drinks</string>
+    <string name="home_log_cup_a11y">Log %2$s of %1$s</string>
+    <string name="home_logged">Logged %1$s %2$s</string>
+    <!-- "Logged 250 ml Coffee, counts as 225 ml": a drink whose hydration factor is not 1. -->
+    <string name="home_logged_counts_as">Logged %1$s %2$s, counts as %3$s</string>
+    <string name="home_log_cup_counts_a11y">Log %2$s of %1$s, counts as %3$s</string>
+    <string name="home_cup_counts_as">Counts as %1$s</string>
+    <string name="home_why_counts">Why drinks count differently</string>
+    <string name="home_undone">Removed %1$s %2$s</string>
+    <string name="home_nothing_to_undo">Nothing to undo today</string>
+    <string name="home_undo">Undo</string>
+    <string name="home_ring_title">Current hydration</string>
+    <string name="home_ring_of_goal">of %1$s today</string>
+    <string name="home_banner_title">Reminders may arrive late</string>
+    <string name="home_banner_body_exact">Android is holding Wateri\'s alarms back. Allow \"Alarms &amp; reminders\" so reminders come on time.</string>
+    <string name="home_banner_body_battery">Battery optimisation can delay reminders while Wateri is in the background.</string>
+    <string name="home_banner_body_both">Android can delay reminders: allow \"Alarms &amp; reminders\" and let Wateri run in the background.</string>
+    <string name="home_banner_fix_exact">Allow alarms</string>
+    <string name="home_banner_fix_battery">Battery settings</string>
+    <string name="home_banner_dismiss">Dismiss for a day</string>
+    <string name="home_grid_cups">My cups</string>
+    <string name="home_grid_today">Drink log</string>
+    <string name="home_grid_empty">No drinks yet today. Tap a cup to log it.</string>
+    <string name="home_grid_log_a11y">%1$s, %2$s at %3$s. Edit</string>
+    <string name="home_grid_percent_of_goal" translatable="false">%1$d%%</string>
+
+    <string name="celebration_title">Congratulations!</string>
+    <string name="celebration_subtitle">New badge earned</string>
+    <string name="celebration_achieved_on">Earned on %1$s</string>
+    <string name="celebration_share">Share badge</string>
+    <string name="celebration_share_text">I earned the “%1$s” badge in Wateri.</string>
+
+    <string name="home_quick">Quick add</string>
+    <string name="home_edit">Edit cups</string>
+    <string name="home_reminders">Reminders</string>
+    <string name="home_change">Choose a companion</string>
+    <string name="home_time">%1$s · %2$s</string>
+    <string name="home_added">Add cups</string>
+    <string name="celebration_done">Done</string>
+    <string name="home_today">Today</string>
+    <string name="home_companion_a11y">%1$s, %2$s</string>
+</resources>

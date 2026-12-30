@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The reminder channel stores its sound as an android.resource://<package>/raw/notif_* URI string, which the
+     resource shrinker cannot see. Pin the bundled notification sounds explicitly. -->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:keep="@raw/notif_*" />

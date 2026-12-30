@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="achievements_title">Badges</string>
+    <string name="achievements_count">Earned %1$d of %2$d</string>
+    <plurals name="achievements_count_label">
+        <item quantity="one">%1$d of %2$d achievement earned</item>
+        <item quantity="other">%1$d of %2$d achievements earned</item>
+    </plurals>
+    <string name="achievements_tab_all">Collection</string>
+    <string name="achievements_tab_achieved">Earned</string>
+    <string name="achievements_section_daily">Daily goal</string>
+    <string name="achievements_section_challenges">Challenges</string>
+    <string name="achievements_section_anniversaries">Anniversaries</string>
+    <string name="achievements_section_exploration">Discoveries</string>
+    <string name="achievements_none_title">No badges yet</string>
+    <string name="achievements_none_body">Log your first drink to earn a badge.</string>
+    <string name="achievements_today">%1$s of %2$s today</string>
+    <string name="achievements_today_met">Goal reached today</string>
+    <string name="achievements_progress">%1$s complete</string>
+    <string name="achievements_achieved_on">Achieved on %1$s</string>
+    <string name="achievements_first_achieved_on">First achieved on %1$s</string>
+    <string name="achievements_share">Share badge</string>
+    <string name="achievements_share_text">I earned the “%1$s” badge in Wateri.</string>
+    <string name="achievements_share_daily">I reached my daily hydration goal with Wateri.</string>
+    <string name="achievements_badge_unlocked">%1$s, earned %2$s</string>
+    <string name="achievements_badge_locked">%1$s, locked, %2$s complete</string>
+    <string name="achievements_badge_not_started">%1$s, locked</string>
+    <string name="achievements_not_earned">Not earned yet</string>
+    <string name="achievements_share_brand">Wateri</string>
+    <string name="achievements_detail">Badge details</string>
+</resources>

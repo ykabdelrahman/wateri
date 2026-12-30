@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application>
+        <receiver
+            android:name=".cup.CupWidgetReceiver"
+            android:exported="false"
+            android:label="@string/widgets_cup_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widgets_cup_info" />
+        </receiver>
+
+        <receiver
+            android:name=".ring.RingWidgetReceiver"
+            android:exported="false"
+            android:label="@string/widgets_ring_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widgets_ring_info" />
+        </receiver>
+
+        <receiver
+            android:name=".character.CharacterWidgetReceiver"
+            android:exported="false"
+            android:label="@string/widgets_character_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widgets_character_info" />
+        </receiver>
+
+        <receiver
+            android:name=".progress.ProgressWidgetReceiver"
+            android:exported="false"
+            android:label="@string/widgets_progress_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widgets_progress_info" />
+        </receiver>
+
+        <!-- Notification quick-log broadcasts this (setPackage) so placed widgets refresh at once. -->
+        <receiver
+            android:name=".update.DrinkLoggedReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.wateri.action.DRINK_LOGGED" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

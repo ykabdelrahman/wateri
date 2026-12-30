@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="notifications_channel_reminders">Reminders</string>
+  <string name="notifications_channel_reminders_description">Reminders to drink water during the day</string>
+  <string name="notifications_channel_achievements">Achievements</string>
+  <string name="notifications_channel_achievements_description">Badges and streaks you unlock</string>
+  <string name="notifications_channel_summary">Daily summary</string>
+  <string name="notifications_channel_summary_description">An end-of-day report of your hydration</string>
+  <string name="notifications_reminder_title">Time to hydrate</string>
+  <!-- Quick-log button: volume then cup name, e.g. "250 ml Water". -->
+  <string name="notifications_quick_log_label" translatable="false">%1$s %2$s</string>
+  <!-- The built-in reminder messages (ReminderDefaults). Keep the #tokens untranslated: they are replaced
+       with the user's values. Edited or custom messages are shown as the user typed them. -->
+  <string name="notifications_message_drink_more">#name, time to drink more water!</string>
+  <string name="notifications_message_another_glass">Time for another glass of water!</string>
+  <string name="notifications_message_stay_hydrated">Have some water to stay hydrated!</string>
+  <string name="notifications_message_behind">You should be at #requiredpercent of your daily hydration goal, so you need to hydrate.</string>
+  <!-- Stands in for #name when the profile has no name: "Hey, time to drink more water!". -->
+  <string name="notifications_default_name">Hey</string>
+  <string name="notifications_summary_title">Your day in water</string>
+  <!-- "You reached 85% today (2,040 ml of 2,400 ml)". -->
+  <string name="notifications_summary_text">You reached %1$d%% today (%2$s of %3$s)</string>
+  <!-- Posted when a drink logged from a reminder button or a widget unlocks achievements. -->
+  <plurals name="notifications_achievement_title">
+    <item quantity="one">Achievement unlocked</item>
+    <item quantity="other">%1$d achievements unlocked</item>
+  </plurals>
+</resources>

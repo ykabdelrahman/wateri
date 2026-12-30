@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="achievements_title">الشارات</string>
+    <string name="achievements_count">حصلت على %1$d من %2$d</string>
+    <plurals name="achievements_count_label">
+        <item quantity="zero">حصلت على %1$d من %2$d إنجاز</item>
+        <item quantity="one">حصلت على %1$d من إنجاز واحد</item>
+        <item quantity="two">حصلت على %1$d من إنجازين</item>
+        <item quantity="few">حصلت على %1$d من %2$d إنجازات</item>
+        <item quantity="many">حصلت على %1$d من %2$d إنجازًا</item>
+        <item quantity="other">حصلت على %1$d من %2$d إنجاز</item>
+    </plurals>
+    <string name="achievements_tab_all">المجموعة</string>
+    <string name="achievements_tab_achieved">المكتسبة</string>
+    <string name="achievements_section_daily">الهدف اليومي</string>
+    <string name="achievements_section_challenges">التحديات</string>
+    <string name="achievements_section_anniversaries">الذكريات السنوية</string>
+    <string name="achievements_section_exploration">الاكتشافات</string>
+    <string name="achievements_none_title">لا توجد أوسمة بعد</string>
+    <string name="achievements_none_body">سجّل أول مشروب لتحصل على شارة.</string>
+    <string name="achievements_today">%1$s من %2$s اليوم</string>
+    <string name="achievements_today_met">تحقّق الهدف اليوم</string>
+    <string name="achievements_progress">مكتمل بنسبة %1$s</string>
+    <string name="achievements_achieved_on">تحقّق في %1$s</string>
+    <string name="achievements_first_achieved_on">تحقّق أول مرة في %1$s</string>
+    <string name="achievements_share">مشاركة الشارة</string>
+    <string name="achievements_share_text">حصلت على وسام “%1$s” في Wateri.</string>
+    <string name="achievements_share_daily">حقّقت هدفي اليومي من الماء مع Wateri.</string>
+    <string name="achievements_badge_unlocked">%1$s، تحقّق %2$s</string>
+    <string name="achievements_badge_locked">%1$s، مقفل، مكتمل بنسبة %2$s</string>
+    <string name="achievements_badge_not_started">%1$s، مقفل</string>
+    <string name="achievements_not_earned">لم تحصل عليها بعد</string>
+    <string name="achievements_share_brand">واتري</string>
+    <string name="achievements_detail">تفاصيل الشارة</string>
+</resources>

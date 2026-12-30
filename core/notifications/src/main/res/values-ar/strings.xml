@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="notifications_channel_reminders">التذكيرات</string>
+  <string name="notifications_channel_reminders_description">تذكيرات بشرب الماء خلال اليوم</string>
+  <string name="notifications_channel_achievements">الإنجازات</string>
+  <string name="notifications_channel_achievements_description">الأوسمة والسلاسل التي تحققها</string>
+  <string name="notifications_channel_summary">الملخص اليومي</string>
+  <string name="notifications_channel_summary_description">تقرير في نهاية اليوم عن شربك للماء</string>
+  <string name="notifications_reminder_title">حان وقت الماء</string>
+  <string name="notifications_message_drink_more">#name، حان وقت شرب المزيد من الماء!</string>
+  <string name="notifications_message_another_glass">حان وقت كوب آخر من الماء!</string>
+  <string name="notifications_message_stay_hydrated">اشرب بعض الماء لتبقى مرتويًا!</string>
+  <string name="notifications_message_behind">يُفترض أن تكون قد بلغت #requiredpercent من هدفك اليومي، فاشرب بعض الماء.</string>
+  <string name="notifications_default_name">مرحبًا</string>
+  <string name="notifications_summary_title">يومك مع الماء</string>
+  <string name="notifications_summary_text">بلغت %1$d%% اليوم (%2$s من %3$s)</string>
+  <plurals name="notifications_achievement_title">
+    <item quantity="zero">لم يُفتح أي إنجاز</item>
+    <item quantity="one">فتحتَ إنجازًا جديدًا</item>
+    <item quantity="two">فتحتَ إنجازين جديدين</item>
+    <item quantity="few">فتحتَ %1$d إنجازات جديدة</item>
+    <item quantity="many">فتحتَ %1$d إنجازًا جديدًا</item>
+    <item quantity="other">فتحتَ %1$d إنجاز جديد</item>
+  </plurals>
+</resources>
