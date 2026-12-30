@@ -11,18 +11,21 @@ permissions:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - name: Prepare Android SDK
+        run: |
+          if [[ ! -f "$ANDROID_HOME/platforms/android-37.0/android.jar" ]]; then
+            JAVA_HOME="$JAVA_HOME_21_X64" sdkmanager "platforms;android-37.0"
+          fi
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
       - uses: gradle/actions/setup-gradle@v4
-      - name: Install Android SDK
-        run: sdkmanager "platforms;android-37.0" "build-tools;37.0.0"
       - name: Build and test
         run: ./gradlew :feature:settings:testDebugUnitTest :app:assembleDebug
