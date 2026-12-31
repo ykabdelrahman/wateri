@@ -1,0 +1,7 @@
+contact_links:
+  - name: Ask the Wateri community
+    url: https://github.com/ykabdelrahman/wateri/discussions/categories/q-a
+    about: Get help with setup, reminders, backups, or other questions.
+  - name: Report a security issue privately
+    url: https://github.com/ykabdelrahman/wateri/security/advisories/new
+    about: Share security issues privately through GitHub.

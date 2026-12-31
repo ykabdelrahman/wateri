@@ -6,6 +6,7 @@
     <a href="https://wateri.vercel.app/#download"><strong>Download for Android</strong></a> ·
     <a href="https://wateri.vercel.app/">Website</a> ·
     <a href="https://wateri.vercel.app/privacy">Privacy</a> ·
+    <a href="#support">Support</a> ·
     <a href="#contributing">Contribute</a>
   </p>
 </div>
@@ -31,7 +32,8 @@ the app. The optional updater checks the Wateri website for new versions.
 ## Install
 
 Wateri supports **Android 8.0 and later**. Download the signed APK from the
-[official website](https://wateri.vercel.app/#download) and open it on your phone. If Android asks
+[official website](https://wateri.vercel.app/#download) or
+[GitHub Releases](https://github.com/ykabdelrahman/wateri/releases/latest), then open it on your phone. If Android asks
 you to allow installs from your browser, follow the [installation guide](https://wateri.vercel.app/support).
 
 To update from the app, open **Settings → About Wateri → App updates**. You can turn automatic
@@ -56,6 +58,14 @@ emulator if you already have the official app installed.
 Wateri uses Kotlin, Jetpack Compose, Room, DataStore and Glance. Start with the
 [architecture guide](docs/ARCHITECTURE.md) for module boundaries and [testing guide](docs/TESTING.md)
 for device checks.
+
+## Support
+
+- [Installation and troubleshooting](https://wateri.vercel.app/support) covers setup, reminders and backups.
+- [GitHub Q&A](https://github.com/ykabdelrahman/wateri/discussions/categories/q-a) is for questions about using Wateri.
+- [GitHub Issues](https://github.com/ykabdelrahman/wateri/issues/new/choose) is for bug reports and feature requests.
+
+If you’d like to support development, you can report a bug, help with a translation or contribute a fix.
 
 ## Contributing
 
