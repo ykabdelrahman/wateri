@@ -45,3 +45,17 @@ standard APK includes the updater and therefore cannot serve as the reference bi
 
 The recipe uses manual build additions so each version can be checked against the F-Droid build
 environment before release. Tag checks read the app version from `gradle.properties`.
+
+## Preparation check
+
+F-Droid Server 2.4.6 linted the draft against fdroiddata's categories, scanned the
+source, and ran a local `fdroid build --test --scan-binary` for version 1.0.0 (3).
+The build used the local Android SDK and Gradle wrapper version. Its final APK kept the
+expected application ID and omitted both updater permissions. The ordinary Android
+debug build and the Settings unit tests passed as well.
+
+The local Gradle build and the recipe build contained the same files. The only differing
+file contents were the Git revision embedded by Android Gradle Plugin, because the two
+builds used different revisions of the preparation branch. Build both reference APKs
+from the identical release commit when testing upstream signing. The final release
+still needs an independent reproducibility check before using the upstream-signing recipe.
