@@ -20,6 +20,9 @@ Builds:
       - yes
     gradleprops:
       - wateri.fdroid=true
+    # Gradle's clean task configures the composite build and compiles these plugins.
+    scandelete:
+      - build-logic/convention/build
 
 AutoUpdateMode: None
 UpdateCheckMode: Tags ^v[0-9]+\.[0-9]+\.[0-9]+$
