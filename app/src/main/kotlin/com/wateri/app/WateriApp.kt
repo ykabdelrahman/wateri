@@ -27,6 +27,7 @@ import androidx.navigation.NavDestination.Companion.hasRoute
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
+import com.wateri.BuildConfig
 import com.wateri.app.navigation.TopLevelDestination
 import com.wateri.app.navigation.WateriBottomBar
 import com.wateri.app.navigation.WateriNavHost
@@ -76,7 +77,7 @@ fun WateriApp(
     // The entry is null for the first composition only; waiting for it also puts the tab bar in the first frame.
     val ready = entry?.destination?.let { homeReady || !it.hasRoute<HomeRoute>() } == true
     if (ready) SideEffect(onContentReady)
-    if (ready && onboardingCompleted) {
+    if (BuildConfig.IN_APP_UPDATES && ready && onboardingCompleted) {
         LaunchUpdatePrompt(showOnHome = current == TopLevelDestination.HOME) {
             navController.navigate(UpdateRoute) { launchSingleTop = true }
         }

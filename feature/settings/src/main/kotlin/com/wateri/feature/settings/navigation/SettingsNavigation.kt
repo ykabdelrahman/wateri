@@ -33,6 +33,7 @@ fun NavGraphBuilder.settingsScreen(
     onNavigate: (SettingsDestination) -> Unit,
     onBack: () -> Unit,
     onOpenDesignGallery: (() -> Unit)?,
+    inAppUpdates: Boolean,
 ) {
     composable<SettingsRoute> { SettingsHomeScreen(onNavigate = onNavigate) }
     composable<ProfileRoute> {
@@ -51,8 +52,24 @@ fun NavGraphBuilder.settingsScreen(
     composable<UnitsRoute> { UnitsScreen(onBack) }
     composable<WeekStartRoute> { WeekStartScreen(onBack) }
     composable<AdvancedRoute> { AdvancedScreen(onOpenDesignGallery, onBack) }
-    composable<AboutRoute> { AboutScreen(onOpenUpdates = { onNavigate(UpdateRoute) }, onBack = onBack) }
-    composable<UpdateRoute> { UpdateScreen(onBack) }
+    composable<AboutRoute> {
+        AboutScreen(
+            onOpenUpdates = if (inAppUpdates) {
+                { onNavigate(UpdateRoute) }
+            } else {
+                null
+            },
+            onBack = onBack,
+        )
+    }
+    composable<UpdateRoute> {
+        if (inAppUpdates) {
+            UpdateScreen(onBack)
+        } else {
+            // A device switching builds can restore a back stack that contained the update screen.
+            AboutScreen(onOpenUpdates = null, onBack = onBack)
+        }
+    }
     composable<RemindersRoute> { RemindersScreen(onNavigate, onBack) }
     composable<ReminderMessagesRoute> { ReminderMessagesScreen(onBack) }
     composable<ReminderWeekDaysRoute> { ReminderWeekDaysScreen(onBack) }

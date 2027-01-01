@@ -75,6 +75,7 @@ fun WateriNavHost(
         )
         achievementsScreen()
         settingsScreen(
+            inAppUpdates = BuildConfig.IN_APP_UPDATES,
             onNavigate = { navController.navigate(it) },
             onBack = { navController.popBackStack() },
             // The design gallery is a developer tool: reachable (and compiled into the graph) in debug builds only.

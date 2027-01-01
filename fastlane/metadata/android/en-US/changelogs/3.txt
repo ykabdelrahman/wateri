@@ -1,0 +1,1 @@
+First F-Droid build of Wateri. Track drinks, set reminders and choose from 24 companions. This edition updates through F-Droid.

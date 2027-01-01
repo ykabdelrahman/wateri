@@ -73,6 +73,11 @@ Bug reports, translations, accessibility fixes and code contributions are welcom
 [Read the contributing guide](CONTRIBUTING.md) for the build and review workflow.
 [Report security issues privately](SECURITY.md).
 
+## F-Droid preparation
+
+See the [F-Droid build and submission guide](docs/FDROID.md) for the store-managed build and
+listing metadata.
+
 ## License
 
 Wateri’s source code is released under the [MIT License](LICENSE). The original character art,

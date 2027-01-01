@@ -31,7 +31,7 @@ import com.wateri.feature.settings.component.SettingsScaffold
  * goal and the drink factors, and the licences of everything bundled.
  */
 @Composable
-internal fun AboutScreen(onOpenUpdates: () -> Unit, onBack: () -> Unit) {
+internal fun AboutScreen(onOpenUpdates: (() -> Unit)?, onBack: () -> Unit) {
     val context = LocalContext.current
     val version = remember { appVersionLabel(context) }
     val language = remember { AppLocales.locale(context).language }
@@ -60,12 +60,14 @@ internal fun AboutScreen(onOpenUpdates: () -> Unit, onBack: () -> Unit) {
                 modifier = Modifier.padding(16.dp),
             )
         }
-        SettingsGroup(title = null) {
-            SettingsRow(
-                stringResource(R.string.settings_updates),
-                leadingIcon = R.drawable.settings_ic_update,
-                onClick = onOpenUpdates,
-            )
+        if (onOpenUpdates != null) {
+            SettingsGroup(title = null) {
+                SettingsRow(
+                    stringResource(R.string.settings_updates),
+                    leadingIcon = R.drawable.settings_ic_update,
+                    onClick = onOpenUpdates,
+                )
+            }
         }
         SettingsGroup(stringResource(R.string.settings_legal)) {
             val legal = listOf(

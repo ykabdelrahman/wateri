@@ -6,13 +6,16 @@ plugins {
     alias(libs.plugins.androidx.baselineprofile)
 }
 
+val fdroidBuild = providers.gradleProperty("wateri.fdroid").map(String::toBooleanStrict).orElse(false).get()
+
 android {
     namespace = "com.wateri"
     defaultConfig {
-        // "alarm" in the id: Transsion ROMs only deliver alarms to such packages (research/OEM_FREEZING.md).
+        // Keep the application ID stable for upgrades and reminder delivery on XOS.
         applicationId = "com.wateri.alarm"
         versionCode = providers.gradleProperty("wateri.versionCode").get().toInt()
         versionName = providers.gradleProperty("wateri.versionName").get()
+        buildConfigField("boolean", "IN_APP_UPDATES", "true")
     }
     // Languages the app ships; keep in step with res/xml/locales_config.xml (docs/LOCALIZATION.md).
     androidResources {
@@ -28,7 +31,9 @@ android {
     // Without that file the release build falls back to the debug key, so it still installs for local testing,
     // but such an APK must never be distributed.
     val keystoreFile = rootProject.file("keystore.properties")
-    val releaseSigning = if (keystoreFile.exists()) {
+    val releaseSigning = if (fdroidBuild) {
+        null
+    } else if (keystoreFile.exists()) {
         val props = Properties().apply { keystoreFile.inputStream().use(::load) }
         signingConfigs.create("release") {
             storeFile = rootProject.file(props.getProperty("storeFile"))
@@ -39,9 +44,13 @@ android {
     } else {
         signingConfigs.getByName("debug")
     }
+    if (fdroidBuild) {
+        sourceSets.getByName("release").manifest.srcFile("src/fdroid/AndroidManifest.xml")
+    }
     buildTypes {
         release {
             signingConfig = releaseSigning
+            buildConfigField("boolean", "IN_APP_UPDATES", (!fdroidBuild).toString())
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")

@@ -1,0 +1,9 @@
+Set a daily hydration goal and log what you drink. Choose one of 24 illustrated companions and watch it fill up as you get closer to your goal.
+
+• Log favorite drinks from the app, widgets or reminder notifications.
+• Schedule reminders at fixed times, on a repeating interval or based on your progress.
+• Review your drink history, daily goals and streaks, and edit past entries.
+• Export your logs as CSV or back up and restore your data as JSON.
+• Use Wateri in English or Arabic, with light and dark themes and layouts for phones and tablets.
+
+Drink tracking and reminders work offline. Wateri has no accounts, ads or analytics. This edition receives updates through F-Droid.

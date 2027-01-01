@@ -82,6 +82,12 @@ class SettingsHealthContentTest {
     }
 
     @Test
+    fun `store-managed builds hide the app updates row`() {
+        compose.setContent { WateriTheme { AboutScreen(onOpenUpdates = null, onBack = {}) } }
+        compose.onNodeWithText("App updates").assertDoesNotExist()
+    }
+
+    @Test
     fun `about lists every source`() {
         compose.setContent { WateriTheme { AboutScreen(onOpenUpdates = {}, onBack = {}) } }
         compose.onNodeWithText("Scientific sources").performScrollTo().assertIsDisplayed()
